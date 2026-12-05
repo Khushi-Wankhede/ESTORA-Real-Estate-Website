@@ -1,0 +1,1368 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+
+	<!-- font awesome link -->
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+	<style>
+		body{
+			background-color: whitesmoke;
+		}
+		.nvb:hover
+		{
+			color: goldenrod !important;
+		}
+
+
+		.hovcard
+		{
+			transition: transform 0.3s ease, box-shadow 0.3s ease;
+		      cursor: pointer;
+		      background-color: #ffffff;
+		      border: 1px solid rgba(0, 0, 0, 0.05);
+		}
+
+		.hovcard:hover 
+		{
+		    transform: translateY(-5px);
+		    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+		}
+
+		#scrollUp
+		{
+			bottom: 20px;
+			right: 20px;
+			background-image: url("images/top.png");
+			width: 38px;
+			height:38px;
+		}
+	</style>
+
+	<script src="js/jquery.min.js"></script>
+	<script src="js/jquery.scrollUp.min.js"></script>
+	<script>
+		
+			$(function(){
+				$.scrollUp({
+					scrollDistance:250,
+					scrollSpeed:1000,
+					scrollImg:true
+				});
+			});
+		
+	</script>
+</head>
+<body>
+	<div class="position-relative " 
+	style="background-image: url('contactphoto.png');
+			background-size: cover;
+			background-position: center;
+			height: 250px;">
+<!-- navbar -->
+
+	<nav class="navbar navbar-expand-lg ">
+			    <div class="container">
+
+			        <!-- Logo -->
+			        <a class="navbar-brand text-white fw-bold" href="#">
+			            <span style="font-size: 32px;">
+			                <i class="fa fa-house-tsunami" style="color: goldenrod;"></i> ESTORA
+			            </span>
+			            <small class="d-block" style="font-size: 12px;">
+			                Real Estate & Property Showcase
+			            </small>
+			        </a>
+
+			        <!-- Three-line button -->
+			        <button class="navbar-toggler bg-white"
+			                type="button"
+			                data-bs-toggle="collapse"
+			                data-bs-target="#navbarMenu"
+			                aria-controls="navbarMenu"
+			                aria-expanded="false"
+			                aria-label="Toggle navigation">
+
+			            <span class="navbar-toggler-icon text-white"></span>
+			        </button>
+
+			        <!-- Menu -->
+			        <div class="collapse navbar-collapse" id="navbarMenu">
+
+			            <div class="navbar-nav ms-auto">
+			                <a class="nav-link text-white nvb" href="StaticWebsite.html">Home</a>
+			                <!-- <a class="nav-link text-white nvb" href="#">Properties</a> -->
+			                <div class="dropdown">
+							  <button class="btn text-white dropdown-toggle nvb" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+							    Properties
+							  </button>
+							  <ul class="dropdown-menu bg-none">
+							    <li><a class="dropdown-item nvb" href="propertytype.html">Property Type</a></li>
+							    
+							    <li><a class="dropdown-item nvb" href="ouragent.html">Our Agents</a></li>
+
+							    <li><a class="dropdown-item nvb" href="guides.html">Guides</a></li>
+							  </ul>
+							</div>
+			                <a class="nav-link text-white nvb" href="about.html">About</a>
+			                <a class="nav-link text-white nvb" href="contact.html">Contact</a>
+			            </div>
+			    	</div>
+				</nav>
+			</div>
+
+<!-- text -->
+			<div class="text-center my-3">
+			    <h2 >Our <span style="color: goldenrod;">Properties</span></h2>
+			    <small><i>Explore our collection of carefully selected properties across prime locations.</i></small>
+			</div>
+
+<!-- cards start -->
+			<div class="container ">
+<!-- villas cards -->
+				<div class="row g-4">
+					<h4>Our Villas</h4>
+
+<!-- villa card 1 -->
+					<div class="col-4 col-md-4 col-lg-4">
+						<div class="card h-100 p-0 hovcard">
+							<img src="villaproperty11.jpg"
+			                     class="card-img-top"
+			                     style="height: 250px; object-fit: cover;"
+			                     alt="Villa">
+
+			                <div class="card-body">
+			                	<div class="d-flex justify-content-between">
+				                	<div>
+					                    <h5 class="card-title mb-0">
+					                       The Grand Aria Villa
+					                    </h5>
+					                    <p class="card-text">
+					                        Discover elegant villa living
+					                    </p>
+				                    </div>
+			                    <a class="text-dark">
+			                    	<i class="fa-solid fa-circle-arrow-right icon-link icon-link-hover" data-bs-target="#exampleModalone" data-bs-toggle="modal" style="font-size:35px;"></i>
+			                    </a>
+			                    </div>
+			                </div>
+						</div>
+					</div>
+
+<!-- villa card 2 -->
+					<div class="col-4 col-md-4 col-lg-4">
+						<div class="card h-100 p-0 hovcard">
+							<img src="villaproperty21.jpg"
+			                     class="card-img-top"
+			                     style="height: 250px; object-fit: cover;"
+			                     alt="Villa">
+
+			                <div class="card-body">
+			                	<div class="d-flex justify-content-between">
+				                	<div>
+					                    <h5 class="card-title mb-0">
+					                       Vrindavan Heights Villa
+					                    </h5>
+					                    <p class="card-text">
+					                        Discover elegant villa living
+					                    </p>
+				                    </div>
+			                    <a class="text-dark">
+			                    	<i class="fa-solid fa-circle-arrow-right icon-link icon-link-hover" data-bs-target="#exampleModaltwo" data-bs-toggle="modal" style="font-size:35px;"></i>
+			                    </a>
+			                    </div>
+			                </div>
+						</div>
+					</div>
+
+<!-- villa card 3 -->
+					<div class="col-4 col-md-4 col-lg-4">
+						<div class="card h-100 p-0 hovcard">
+							<img src="villaproperty31.jpg"
+			                     class="card-img-top"
+			                     style="height: 250px; object-fit: cover;"
+			                     alt="Villa">
+
+			                <div class="card-body">
+			                	<div class="d-flex justify-content-between">
+				                	<div>
+					                    <h5 class="card-title mb-0">
+					                       Ivory Crest Villa
+					                    </h5>
+					                    <p class="card-text">
+					                        Discover elegant villa living
+					                    </p>
+				                    </div>
+			                    <a class="text-dark">
+			                    	<i class="fa-solid fa-circle-arrow-right icon-link icon-link-hover" data-bs-target="#exampleModalthree" data-bs-toggle="modal" style="font-size:35px;"></i>
+			                    </a>
+			                    </div>
+			                </div>
+						</div>
+					</div>
+				</div>
+
+<!-- villa row 2 -->
+				<div class="row g-4 mt-3">
+
+<!-- villa card 4 -->
+					<div class="col-4 col-md-4 col-lg-4">
+						<div class="card h-100 p-0 hovcard">
+							<img src="villaproperty41.jpg"
+			                     class="card-img-top"
+			                     style="height: 250px; object-fit: cover;"
+			                     alt="Villa">
+
+			                <div class="card-body">
+			                	<div class="d-flex justify-content-between">
+				                	<div>
+					                    <h5 class="card-title mb-0">
+					                       Royal Palm Villa
+					                    </h5>
+					                    <p class="card-text">
+					                        Discover elegant villa living
+					                    </p>
+				                    </div>
+			                    <a class="text-dark">
+			                    	<i class="fa-solid fa-circle-arrow-right icon-link icon-link-hover" data-bs-target="#exampleModalfour" data-bs-toggle="modal" style="font-size:35px;"></i>
+			                    </a>
+			                    </div>
+			                </div>
+						</div>
+					</div>
+
+<!-- villa card 5 -->
+					<div class="col-4 col-md-4 col-lg-4">
+						<div class="card h-100 p-0 hovcard">
+							<img src="villaproperty51.jpg"
+			                     class="card-img-top"
+			                     style="height: 250px; object-fit: cover;"
+			                     alt="Villa">
+
+			                <div class="card-body">
+			                	<div class="d-flex justify-content-between">
+				                	<div>
+					                    <h5 class="card-title mb-0">
+					                       Aarohi Greens Villa
+					                    </h5>
+					                    <p class="card-text">
+					                        Discover elegant villa living
+					                    </p>
+				                    </div>
+			                    <a class="text-dark">
+			                    	<i class="fa-solid fa-circle-arrow-right icon-link icon-link-hover" data-bs-target="#exampleModalfive" data-bs-toggle="modal" style="font-size:35px;"></i>
+			                    </a>
+			                    </div>
+			                </div>
+						</div>
+					</div>
+
+<!-- villa card 6 -->
+					<div class="col-4 col-md-4 col-lg-4">
+						<div class="card h-100 p-0 hovcard">
+							<img src="villafront.jpg"
+			                     class="card-img-top"
+			                     style="height: 250px; object-fit: cover;"
+			                     alt="Villa">
+
+			                <div class="card-body">
+			                	<div class="d-flex justify-content-between">
+				                	<div>
+					                    <h5 class="card-title mb-0">
+					                       Serene Woods Villa
+					                    </h5>
+					                    <p class="card-text">
+					                        Discover elegant villa living
+					                    </p>
+				                    </div>
+			                    <a class="text-dark">
+			                    	<i class="fa-solid fa-circle-arrow-right icon-link icon-link-hover" data-bs-target="#exampleModalsix" data-bs-toggle="modal" style="font-size:35px;"></i>
+			                    </a>
+			                    </div>
+			                </div>
+						</div>
+					</div>
+				</div>
+			</div>
+
+
+<!-- Modal Villas -->
+
+<!-- Modal villa one -->
+		<div class="modal fade" id="exampleModalone" tabindex="-1" aria-labelledby="exampleModalLabelOne" aria-hidden="true">
+		  <div class="modal-dialog modal-dialog-scrollable modal-fullscreen">
+		    <div class="modal-content">
+		      <div class="modal-header">
+		        <h1 class="modal-title fs-5" id="exampleModalLabelOne">The Grand Aria Villa</h1>
+		        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+		      </div>
+
+		      <div class="modal-body">
+				
+				<div class="row g-4">
+
+					<div class="col-12 col-md-6 col-lg-6">
+
+						<div id="carouselExampleFadeOne" class="carousel slide carousel-fade">
+						  <div class="carousel-inner">
+
+						    <div class="carousel-item active">
+						      <img src="villaproperty11.jpg" class="d-block w-100 img-fluid" style="height: 600px; object-fit: cover;" alt="The Grand Aria Villa">
+						    </div>
+
+						    <div class="carousel-item">
+						      <img src="villaproperty42.jpg" class="d-block w-100 img-fluid" style="height: 600px; object-fit: cover;" alt="The Grand Aria Villa">
+						    </div>
+
+						    <div class="carousel-item">
+						      <img src="villaproperty43.jpg" class="d-block w-100 img-fluid" style="height: 600px; object-fit: cover;" alt="The Grand Aria Villa">
+						    </div>
+
+						    <div class="carousel-item">
+						      <img src="villaproperty44.jpg" class="d-block w-100 img-fluid" style="height: 600px; object-fit: cover;" alt="The Grand Aria Villa">
+						    </div>
+
+						    <div class="carousel-item">
+						      <img src="villaproperty45.jpg" class="d-block w-100 img-fluid" style="height: 600px; object-fit: cover;" alt="The Grand Aria Villa">
+						    </div>
+
+						    <div class="carousel-item">
+						      <img src="villaproperty46.jpg" class="d-block w-100 img-fluid" style="height: 600px; object-fit: cover;" alt="The Grand Aria Villa">
+						    </div>
+
+						  </div>
+
+						  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleFadeOne" data-bs-slide="prev">
+						    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+						    <span class="visually-hidden">Previous</span>
+						  </button>
+
+						  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleFadeOne" data-bs-slide="next">
+						    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+						    <span class="visually-hidden">Next</span>
+						  </button>
+						</div>
+
+					</div>
+
+<!-- Property Information -->
+ 					<div class="col-12 col-md-6 col-lg-6">
+					    <div class="mt-4">
+
+					        <h3>The Grand Aria Villa</h3>
+
+					        <p class="text-muted mb-2">
+					            <i class="fa-solid fa-location-dot"></i>
+					            Wardha Road, Nagpur, Maharashtra
+					        </p>
+
+					        <h4 class="mb-3">₹1.25 Crore</h4>
+
+					        <div class="row g-3">
+
+					            <div class="col-6 col-md-4">
+					                <div class="border rounded p-3 text-center">
+					                    <i class="fa-solid fa-ruler-combined"></i>
+					                    <p class="mb-0">2,400 sq. ft.</p>
+					                    <small class="text-muted">Area</small>
+					                </div>
+					            </div>
+
+					            <div class="col-6 col-md-4">
+					                <div class="border rounded p-3 text-center">
+					                    <i class="fa-solid fa-bed"></i>
+					                    <p class="mb-0">4</p>
+					                    <small class="text-muted">Bedrooms</small>
+					                </div>
+					            </div>
+
+					            <div class="col-6 col-md-4">
+					                <div class="border rounded p-3 text-center">
+					                    <i class="fa-solid fa-bath"></i>
+					                    <p class="mb-0">4</p>
+					                    <small class="text-muted">Bathrooms</small>
+					                </div>
+					            </div>
+
+					            <div class="col-6 col-md-4">
+					                <div class="border rounded p-3 text-center">
+					                    <i class="fa-solid fa-car"></i>
+					                    <p class="mb-0">2 Cars</p>
+					                    <small class="text-muted">Parking</small>
+					                </div>
+					            </div>
+
+					            <div class="col-6 col-md-4">
+					                <div class="border rounded p-3 text-center">
+					                    <i class="fa-solid fa-house"></i>
+					                    <p class="mb-0">2 Floors</p>
+					                    <small class="text-muted">Structure</small>
+					                </div>
+					            </div>
+
+					            <div class="col-6 col-md-4">
+					                <div class="border rounded p-3 text-center">
+					                    <i class="fa-solid fa-calendar"></i>
+					                    <p class="mb-0">2024</p>
+					                    <small class="text-muted">Built</small>
+					                </div>
+					            </div>
+
+					        </div>
+
+					        <hr>
+
+					        <h5>Property Details</h5>
+
+					        <p>
+					            The Grand Aria Villa offers spacious interiors, elegant
+					            living areas and a peaceful setting designed for comfortable
+					            family living. The villa combines modern finishes with
+					            generous outdoor space.
+					        </p>
+
+					        <div class="row">
+					            <div class="col-md-6">
+					                <p><strong>Property Type:</strong> Villa</p>
+					                <p><strong>Furnishing:</strong> Semi-Furnished</p>
+					            </div>
+
+					            <div class="col-md-6">
+					                <p><strong>Status:</strong> Ready to Move</p>
+					                <p><strong>Facing:</strong> East</p>
+					            </div>
+					        </div>
+
+					    </div>
+					</div>
+
+				</div>
+
+		      </div>
+
+		      <div class="modal-footer">
+		        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+		        <a href="contact.html">
+		        	<button type="button" class="btn btn-primary">Enquire Now</button>
+		        </a>
+		      </div>
+
+		    </div>
+		  </div>
+		</div>
+
+
+<!-- Modal villa two -->
+		<div class="modal fade" id="exampleModaltwo" tabindex="-1" aria-labelledby="exampleModalLabelTwo" aria-hidden="true">
+		  <div class="modal-dialog modal-dialog-scrollable modal-fullscreen">
+		    <div class="modal-content">
+
+		      <div class="modal-header">
+		        <h1 class="modal-title fs-5" id="exampleModalLabelTwo">Vrindavan Heights Villa</h1>
+		        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+		      </div>
+
+		      <div class="modal-body">
+
+				<div class="row g-4">
+
+					<div class="col-12 col-md-6 col-lg-6">
+
+						<div id="carouselExampleFadeTwo" class="carousel slide carousel-fade">
+						  <div class="carousel-inner">
+
+						    <div class="carousel-item active">
+						      <img src="villaproperty21.jpg" class="d-block w-100 img-fluid" style="height: 600px; object-fit: cover;" alt="Vrindavan Heights Villa">
+						    </div>
+
+						    <div class="carousel-item">
+						      <img src="villaproperty22.jpg" class="d-block w-100 img-fluid" style="height: 600px; object-fit: cover;" alt="Vrindavan Heights Villa">
+						    </div>
+
+						    <div class="carousel-item">
+						      <img src="villaproperty23.jpg" class="d-block w-100 img-fluid" style="height: 600px; object-fit: cover;" alt="Vrindavan Heights Villa">
+						    </div>
+
+						    <div class="carousel-item">
+						      <img src="villaproperty24.jpg" class="d-block w-100 img-fluid" style="height: 600px; object-fit: cover;" alt="Vrindavan Heights Villa">
+						    </div>
+
+						    <div class="carousel-item">
+						      <img src="villaproperty25.jpg" class="d-block w-100 img-fluid" style="height: 600px; object-fit: cover;" alt="Vrindavan Heights Villa">
+						    </div>
+
+						    <div class="carousel-item">
+						      <img src="villaproperty26.jpg" class="d-block w-100 img-fluid" style="height: 600px; object-fit: cover;" alt="Vrindavan Heights Villa">
+						    </div>
+
+						  </div>
+
+						  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleFadeTwo" data-bs-slide="prev">
+						    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+						    <span class="visually-hidden">Previous</span>
+						  </button>
+
+						  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleFadeTwo" data-bs-slide="next">
+						    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+						    <span class="visually-hidden">Next</span>
+						  </button>
+						</div>
+
+					</div>
+
+ 					<div class="col-12 col-md-6 col-lg-6">
+					    <div class="mt-4">
+
+					        <h3>Vrindavan Heights Villa</h3>
+
+					        <p class="text-muted mb-2">
+					            <i class="fa-solid fa-location-dot"></i>
+					            Manish Nagar, Nagpur, Maharashtra
+					        </p>
+
+					        <h4 class="mb-3">₹98 Lakh</h4>
+
+					        <div class="row g-3">
+
+					            <div class="col-6 col-md-4">
+					                <div class="border rounded p-3 text-center">
+					                    <i class="fa-solid fa-ruler-combined"></i>
+					                    <p class="mb-0">2,050 sq. ft.</p>
+					                    <small class="text-muted">Area</small>
+					                </div>
+					            </div>
+
+					            <div class="col-6 col-md-4">
+					                <div class="border rounded p-3 text-center">
+					                    <i class="fa-solid fa-bed"></i>
+					                    <p class="mb-0">3</p>
+					                    <small class="text-muted">Bedrooms</small>
+					                </div>
+					            </div>
+
+					            <div class="col-6 col-md-4">
+					                <div class="border rounded p-3 text-center">
+					                    <i class="fa-solid fa-bath"></i>
+					                    <p class="mb-0">3</p>
+					                    <small class="text-muted">Bathrooms</small>
+					                </div>
+					            </div>
+
+					            <div class="col-6 col-md-4">
+					                <div class="border rounded p-3 text-center">
+					                    <i class="fa-solid fa-car"></i>
+					                    <p class="mb-0">2 Cars</p>
+					                    <small class="text-muted">Parking</small>
+					                </div>
+					            </div>
+
+					            <div class="col-6 col-md-4">
+					                <div class="border rounded p-3 text-center">
+					                    <i class="fa-solid fa-house"></i>
+					                    <p class="mb-0">2 Floors</p>
+					                    <small class="text-muted">Structure</small>
+					                </div>
+					            </div>
+
+					            <div class="col-6 col-md-4">
+					                <div class="border rounded p-3 text-center">
+					                    <i class="fa-solid fa-calendar"></i>
+					                    <p class="mb-0">2023</p>
+					                    <small class="text-muted">Built</small>
+					                </div>
+					            </div>
+
+					        </div>
+
+					        <hr>
+
+					        <h5>Property Details</h5>
+
+					        <p>
+					            Vrindavan Heights Villa is a comfortable family villa
+					            featuring bright interiors, practical living spaces and
+					            a peaceful residential environment. It is designed for
+					            modern everyday living.
+					        </p>
+
+					        <div class="row">
+					            <div class="col-md-6">
+					                <p><strong>Property Type:</strong> Villa</p>
+					                <p><strong>Furnishing:</strong> Fully Furnished</p>
+					            </div>
+
+					            <div class="col-md-6">
+					                <p><strong>Status:</strong> Ready to Move</p>
+					                <p><strong>Facing:</strong> North</p>
+					            </div>
+					        </div>
+
+					    </div>
+					</div>
+
+				</div>
+
+		      </div>
+
+		      <div class="modal-footer">
+		        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+		        <a href="contact.html">
+		        	<button type="button" class="btn btn-primary">Enquire Now</button>
+		        </a>
+		      </div>
+
+		    </div>
+		  </div>
+		</div>
+
+
+<!-- Modal villa three -->
+		<div class="modal fade" id="exampleModalthree" tabindex="-1" aria-labelledby="exampleModalLabelThree" aria-hidden="true">
+		  <div class="modal-dialog modal-dialog-scrollable modal-fullscreen">
+		    <div class="modal-content">
+
+		      <div class="modal-header">
+		        <h1 class="modal-title fs-5" id="exampleModalLabelThree">Ivory Crest Villa</h1>
+		        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+		      </div>
+
+		      <div class="modal-body">
+
+				<div class="row g-4">
+
+					<div class="col-12 col-md-6 col-lg-6">
+
+						<div id="carouselExampleFadeThree" class="carousel slide carousel-fade">
+						  <div class="carousel-inner">
+
+						    <div class="carousel-item active">
+						      <img src="villaproperty31.jpg" class="d-block w-100 img-fluid" style="height: 600px; object-fit: cover;" alt="Ivory Crest Villa">
+						    </div>
+
+						    <div class="carousel-item">
+						      <img src="villaproperty32.jpg" class="d-block w-100 img-fluid" style="height: 600px; object-fit: cover;" alt="Ivory Crest Villa">
+						    </div>
+
+						    <div class="carousel-item">
+						      <img src="villaproperty33.jpg" class="d-block w-100 img-fluid" style="height: 600px; object-fit: cover;" alt="Ivory Crest Villa">
+						    </div>
+
+						    <div class="carousel-item">
+						      <img src="villaproperty34.jpg" class="d-block w-100 img-fluid" style="height: 600px; object-fit: cover;" alt="Ivory Crest Villa">
+						    </div>
+
+						    <div class="carousel-item">
+						      <img src="villaproperty35.jpg" class="d-block w-100 img-fluid" style="height: 600px; object-fit: cover;" alt="Ivory Crest Villa">
+						    </div>
+
+						    <div class="carousel-item">
+						      <img src="villaproperty36.jpg" class="d-block w-100 img-fluid" style="height: 600px; object-fit: cover;" alt="Ivory Crest Villa">
+						    </div>
+
+						  </div>
+
+						  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleFadeThree" data-bs-slide="prev">
+						    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+						    <span class="visually-hidden">Previous</span>
+						  </button>
+
+						  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleFadeThree" data-bs-slide="next">
+						    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+						    <span class="visually-hidden">Next</span>
+						  </button>
+						</div>
+
+					</div>
+
+ 					<div class="col-12 col-md-6 col-lg-6">
+					    <div class="mt-4">
+
+					        <h3>Ivory Crest Villa</h3>
+
+					        <p class="text-muted mb-2">
+					            <i class="fa-solid fa-location-dot"></i>
+					            Civil Lines, Nagpur, Maharashtra
+					        </p>
+
+					        <h4 class="mb-3">₹1.45 Crore</h4>
+
+					        <div class="row g-3">
+
+					            <div class="col-6 col-md-4">
+					                <div class="border rounded p-3 text-center">
+					                    <i class="fa-solid fa-ruler-combined"></i>
+					                    <p class="mb-0">2,750 sq. ft.</p>
+					                    <small class="text-muted">Area</small>
+					                </div>
+					            </div>
+
+					            <div class="col-6 col-md-4">
+					                <div class="border rounded p-3 text-center">
+					                    <i class="fa-solid fa-bed"></i>
+					                    <p class="mb-0">4</p>
+					                    <small class="text-muted">Bedrooms</small>
+					                </div>
+					            </div>
+
+					            <div class="col-6 col-md-4">
+					                <div class="border rounded p-3 text-center">
+					                    <i class="fa-solid fa-bath"></i>
+					                    <p class="mb-0">4</p>
+					                    <small class="text-muted">Bathrooms</small>
+					                </div>
+					            </div>
+
+					            <div class="col-6 col-md-4">
+					                <div class="border rounded p-3 text-center">
+					                    <i class="fa-solid fa-car"></i>
+					                    <p class="mb-0">3 Cars</p>
+					                    <small class="text-muted">Parking</small>
+					                </div>
+					            </div>
+
+					            <div class="col-6 col-md-4">
+					                <div class="border rounded p-3 text-center">
+					                    <i class="fa-solid fa-house"></i>
+					                    <p class="mb-0">2 Floors</p>
+					                    <small class="text-muted">Structure</small>
+					                </div>
+					            </div>
+
+					            <div class="col-6 col-md-4">
+					                <div class="border rounded p-3 text-center">
+					                    <i class="fa-solid fa-calendar"></i>
+					                    <p class="mb-0">2025</p>
+					                    <small class="text-muted">Built</small>
+					                </div>
+					            </div>
+
+					        </div>
+
+					        <hr>
+
+					        <h5>Property Details</h5>
+
+					        <p>
+					            Ivory Crest Villa is a premium residence designed with
+					            spacious rooms, refined interiors and comfortable private
+					            spaces. Its generous layout makes it suitable for families
+					            looking for a sophisticated lifestyle.
+					        </p>
+
+					        <div class="row">
+					            <div class="col-md-6">
+					                <p><strong>Property Type:</strong> Villa</p>
+					                <p><strong>Furnishing:</strong> Semi-Furnished</p>
+					            </div>
+
+					            <div class="col-md-6">
+					                <p><strong>Status:</strong> Ready to Move</p>
+					                <p><strong>Facing:</strong> West</p>
+					            </div>
+					        </div>
+
+					    </div>
+					</div>
+
+				</div>
+
+		      </div>
+
+		      <div class="modal-footer">
+		        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+		        <a href="contact.html">
+		        	<button type="button" class="btn btn-primary">Enquire Now</button>
+		        </a>
+		      </div>
+
+		    </div>
+		  </div>
+		</div>
+
+
+<!-- Modal villa four -->
+		<div class="modal fade" id="exampleModalfour" tabindex="-1" aria-labelledby="exampleModalLabelFour" aria-hidden="true">
+		  <div class="modal-dialog modal-dialog-scrollable modal-fullscreen">
+		    <div class="modal-content">
+
+		      <div class="modal-header">
+		        <h1 class="modal-title fs-5" id="exampleModalLabelFour">Royal Palm Villa</h1>
+		        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+		      </div>
+
+		      <div class="modal-body">
+
+				<div class="row g-4">
+
+					<div class="col-12 col-md-6 col-lg-6">
+
+						<div id="carouselExampleFadeFour" class="carousel slide carousel-fade">
+						  <div class="carousel-inner">
+
+						    <div class="carousel-item active">
+						      <img src="villaproperty41.jpg" class="d-block w-100 img-fluid" style="height: 600px; object-fit: cover;" alt="Royal Palm Villa">
+						    </div>
+
+						    <div class="carousel-item">
+						      <img src="villaproperty12.jpg" class="d-block w-100 img-fluid" style="height: 600px; object-fit: cover;" alt="Royal Palm Villa">
+						    </div>
+
+						    <div class="carousel-item">
+						      <img src="villaproperty13.jpg" class="d-block w-100 img-fluid" style="height: 600px; object-fit: cover;" alt="Royal Palm Villa">
+						    </div>
+
+						    <div class="carousel-item">
+						      <img src="villaproperty14.jpg" class="d-block w-100 img-fluid" style="height: 600px; object-fit: cover;" alt="Royal Palm Villa">
+						    </div>
+
+						    <div class="carousel-item">
+						      <img src="villaproperty15.jpg" class="d-block w-100 img-fluid" style="height: 600px; object-fit: cover;" alt="Royal Palm Villa">
+						    </div>
+
+						    <div class="carousel-item">
+						      <img src="villaproperty16.jpg" class="d-block w-100 img-fluid" style="height: 600px; object-fit: cover;" alt="Royal Palm Villa">
+						    </div>
+
+						  </div>
+
+						  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleFadeFour" data-bs-slide="prev">
+						    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+						    <span class="visually-hidden">Previous</span>
+						  </button>
+
+						  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleFadeFour" data-bs-slide="next">
+						    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+						    <span class="visually-hidden">Next</span>
+						  </button>
+						</div>
+
+					</div>
+
+ 					<div class="col-12 col-md-6 col-lg-6">
+					    <div class="mt-4">
+
+					        <h3>Royal Palm Villa</h3>
+
+					        <p class="text-muted mb-2">
+					            <i class="fa-solid fa-location-dot"></i>
+					            Besa, Nagpur, Maharashtra
+					        </p>
+
+					        <h4 class="mb-3">₹1.10 Crore</h4>
+
+					        <div class="row g-3">
+
+					            <div class="col-6 col-md-4">
+					                <div class="border rounded p-3 text-center">
+					                    <i class="fa-solid fa-ruler-combined"></i>
+					                    <p class="mb-0">2,300 sq. ft.</p>
+					                    <small class="text-muted">Area</small>
+					                </div>
+					            </div>
+
+					            <div class="col-6 col-md-4">
+					                <div class="border rounded p-3 text-center">
+					                    <i class="fa-solid fa-bed"></i>
+					                    <p class="mb-0">4</p>
+					                    <small class="text-muted">Bedrooms</small>
+					                </div>
+					            </div>
+
+					            <div class="col-6 col-md-4">
+					                <div class="border rounded p-3 text-center">
+					                    <i class="fa-solid fa-bath"></i>
+					                    <p class="mb-0">3</p>
+					                    <small class="text-muted">Bathrooms</small>
+					                </div>
+					            </div>
+
+					            <div class="col-6 col-md-4">
+					                <div class="border rounded p-3 text-center">
+					                    <i class="fa-solid fa-car"></i>
+					                    <p class="mb-0">2 Cars</p>
+					                    <small class="text-muted">Parking</small>
+					                </div>
+					            </div>
+
+					            <div class="col-6 col-md-4">
+					                <div class="border rounded p-3 text-center">
+					                    <i class="fa-solid fa-house"></i>
+					                    <p class="mb-0">2 Floors</p>
+					                    <small class="text-muted">Structure</small>
+					                </div>
+					            </div>
+
+					            <div class="col-6 col-md-4">
+					                <div class="border rounded p-3 text-center">
+					                    <i class="fa-solid fa-calendar"></i>
+					                    <p class="mb-0">2024</p>
+					                    <small class="text-muted">Built</small>
+					                </div>
+					            </div>
+
+					        </div>
+
+					        <hr>
+
+					        <h5>Property Details</h5>
+
+					        <p>
+					            Royal Palm Villa offers a balanced combination of
+					            contemporary interiors and spacious living areas. The
+					            property provides a calm residential setting with
+					            comfortable spaces for family gatherings and everyday life.
+					        </p>
+
+					        <div class="row">
+					            <div class="col-md-6">
+					                <p><strong>Property Type:</strong> Villa</p>
+					                <p><strong>Furnishing:</strong> Semi-Furnished</p>
+					            </div>
+
+					            <div class="col-md-6">
+					                <p><strong>Status:</strong> Ready to Move</p>
+					                <p><strong>Facing:</strong> South</p>
+					            </div>
+					        </div>
+
+					    </div>
+					</div>
+
+				</div>
+
+		      </div>
+
+		      <div class="modal-footer">
+		        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+		        <a href="contact.html">
+		        	<button type="button" class="btn btn-primary">Enquire Now</button>
+		        </a>
+		      </div>
+
+		    </div>
+		  </div>
+		</div>
+
+
+<!-- Modal villa five -->
+		<div class="modal fade" id="exampleModalfive" tabindex="-1" aria-labelledby="exampleModalLabelFive" aria-hidden="true">
+		  <div class="modal-dialog modal-dialog-scrollable modal-fullscreen">
+		    <div class="modal-content">
+
+		      <div class="modal-header">
+		        <h1 class="modal-title fs-5" id="exampleModalLabelFive">Aarohi Greens Villa</h1>
+		        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+		      </div>
+
+		      <div class="modal-body">
+
+				<div class="row g-4">
+
+					<div class="col-12 col-md-6 col-lg-6">
+
+						<div id="carouselExampleFadeFive" class="carousel slide carousel-fade">
+						  <div class="carousel-inner">
+
+						    <div class="carousel-item active">
+						      <img src="villaproperty51.jpg" class="d-block w-100 img-fluid" style="height: 600px; object-fit: cover;" alt="Aarohi Greens Villa">
+						    </div>
+
+						    <div class="carousel-item">
+						      <img src="villaproperty52.jpg" class="d-block w-100 img-fluid" style="height: 600px; object-fit: cover;" alt="Aarohi Greens Villa">
+						    </div>
+
+						    <div class="carousel-item">
+						      <img src="villaproperty53.jpg" class="d-block w-100 img-fluid" style="height: 600px; object-fit: cover;" alt="Aarohi Greens Villa">
+						    </div>
+
+						    <div class="carousel-item">
+						      <img src="villaproperty54.jpg" class="d-block w-100 img-fluid" style="height: 600px; object-fit: cover;" alt="Aarohi Greens Villa">
+						    </div>
+
+						    <div class="carousel-item">
+						      <img src="villaproperty55.jpg" class="d-block w-100 img-fluid" style="height: 600px; object-fit: cover;" alt="Aarohi Greens Villa">
+						    </div>
+
+						    <div class="carousel-item">
+						      <img src="villaproperty56.jpg" class="d-block w-100 img-fluid" style="height: 600px; object-fit: cover;" alt="Aarohi Greens Villa">
+						    </div>
+
+						  </div>
+
+						  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleFadeFive" data-bs-slide="prev">
+						    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+						    <span class="visually-hidden">Previous</span>
+						  </button>
+
+						  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleFadeFive" data-bs-slide="next">
+						    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+						    <span class="visually-hidden">Next</span>
+						  </button>
+						</div>
+
+					</div>
+
+ 					<div class="col-12 col-md-6 col-lg-6">
+					    <div class="mt-4">
+
+					        <h3>Aarohi Greens Villa</h3>
+
+					        <p class="text-muted mb-2">
+					            <i class="fa-solid fa-location-dot"></i>
+					            Hingna Road, Nagpur, Maharashtra
+					        </p>
+
+					        <h4 class="mb-3">₹92 Lakh</h4>
+
+					        <div class="row g-3">
+
+					            <div class="col-6 col-md-4">
+					                <div class="border rounded p-3 text-center">
+					                    <i class="fa-solid fa-ruler-combined"></i>
+					                    <p class="mb-0">1,950 sq. ft.</p>
+					                    <small class="text-muted">Area</small>
+					                </div>
+					            </div>
+
+					            <div class="col-6 col-md-4">
+					                <div class="border rounded p-3 text-center">
+					                    <i class="fa-solid fa-bed"></i>
+					                    <p class="mb-0">3</p>
+					                    <small class="text-muted">Bedrooms</small>
+					                </div>
+					            </div>
+
+					            <div class="col-6 col-md-4">
+					                <div class="border rounded p-3 text-center">
+					                    <i class="fa-solid fa-bath"></i>
+					                    <p class="mb-0">3</p>
+					                    <small class="text-muted">Bathrooms</small>
+					                </div>
+					            </div>
+
+					            <div class="col-6 col-md-4">
+					                <div class="border rounded p-3 text-center">
+					                    <i class="fa-solid fa-car"></i>
+					                    <p class="mb-0">2 Cars</p>
+					                    <small class="text-muted">Parking</small>
+					                </div>
+					            </div>
+
+					            <div class="col-6 col-md-4">
+					                <div class="border rounded p-3 text-center">
+					                    <i class="fa-solid fa-house"></i>
+					                    <p class="mb-0">2 Floors</p>
+					                    <small class="text-muted">Structure</small>
+					                </div>
+					            </div>
+
+					            <div class="col-6 col-md-4">
+					                <div class="border rounded p-3 text-center">
+					                    <i class="fa-solid fa-calendar"></i>
+					                    <p class="mb-0">2023</p>
+					                    <small class="text-muted">Built</small>
+					                </div>
+					            </div>
+
+					        </div>
+
+					        <hr>
+
+					        <h5>Property Details</h5>
+
+					        <p>
+					            Aarohi Greens Villa is a welcoming family residence
+					            surrounded by a peaceful neighbourhood. It offers
+					            comfortable bedrooms, well-planned living spaces and
+					            modern amenities for everyday convenience.
+					        </p>
+
+					        <div class="row">
+					            <div class="col-md-6">
+					                <p><strong>Property Type:</strong> Villa</p>
+					                <p><strong>Furnishing:</strong> Semi-Furnished</p>
+					            </div>
+
+					            <div class="col-md-6">
+					                <p><strong>Status:</strong> Ready to Move</p>
+					                <p><strong>Facing:</strong> East</p>
+					            </div>
+					        </div>
+
+					    </div>
+					</div>
+
+				</div>
+
+		      </div>
+
+		      <div class="modal-footer">
+		        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+		        <a href="contact.html">
+		        	<button type="button" class="btn btn-primary">Enquire Now</button>
+		        </a>
+		      </div>
+
+		    </div>
+		  </div>
+		</div>
+
+
+<!-- Modal villa six -->
+		<div class="modal fade" id="exampleModalsix" tabindex="-1" aria-labelledby="exampleModalLabelSix" aria-hidden="true">
+		  <div class="modal-dialog modal-dialog-scrollable modal-fullscreen">
+		    <div class="modal-content">
+
+		      <div class="modal-header">
+		        <h1 class="modal-title fs-5" id="exampleModalLabelSix">Serene Woods Villa</h1>
+		        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+		      </div>
+
+		      <div class="modal-body">
+
+				<div class="row g-4">
+
+					<div class="col-12 col-md-6 col-lg-6">
+
+						<div id="carouselExampleFadeSix" class="carousel slide carousel-fade">
+						  <div class="carousel-inner">
+
+						    <div class="carousel-item active">
+						      <img src="villaproperty61.jpg" class="d-block w-100 img-fluid" style="height: 600px; object-fit: cover;" alt="Serene Woods Villa">
+						    </div>
+
+						    <div class="carousel-item">
+						      <img src="villaproperty62.jpg" class="d-block w-100 img-fluid" style="height: 600px; object-fit: cover;" alt="Serene Woods Villa">
+						    </div>
+
+						    <div class="carousel-item">
+						      <img src="villaproperty63.jpg" class="d-block w-100 img-fluid" style="height: 600px; object-fit: cover;" alt="Serene Woods Villa">
+						    </div>
+
+						    <div class="carousel-item">
+						      <img src="villaproperty64.jpg" class="d-block w-100 img-fluid" style="height: 600px; object-fit: cover;" alt="Serene Woods Villa">
+						    </div>
+
+						    <div class="carousel-item">
+						      <img src="villaproperty65.jpg" class="d-block w-100 img-fluid" style="height: 600px; object-fit: cover;" alt="Serene Woods Villa">
+						    </div>
+
+						    <div class="carousel-item">
+						      <img src="villaproperty66.jpg" class="d-block w-100 img-fluid" style="height: 600px; object-fit: cover;" alt="Serene Woods Villa">
+						    </div>
+
+						  </div>
+
+						  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleFadeSix" data-bs-slide="prev">
+						    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+						    <span class="visually-hidden">Previous</span>
+						  </button>
+
+						  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleFadeSix" data-bs-slide="next">
+						    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+						    <span class="visually-hidden">Next</span>
+						  </button>
+						</div>
+
+					</div>
+
+ 					<div class="col-12 col-md-6 col-lg-6">
+					    <div class="mt-4">
+
+					        <h3>Serene Woods Villa</h3>
+
+					        <p class="text-muted mb-2">
+					            <i class="fa-solid fa-location-dot"></i>
+					            Koradi Road, Nagpur, Maharashtra
+					        </p>
+
+					        <h4 class="mb-3">₹1.35 Crore</h4>
+
+					        <div class="row g-3">
+
+					            <div class="col-6 col-md-4">
+					                <div class="border rounded p-3 text-center">
+					                    <i class="fa-solid fa-ruler-combined"></i>
+					                    <p class="mb-0">2,600 sq. ft.</p>
+					                    <small class="text-muted">Area</small>
+					                </div>
+					            </div>
+
+					            <div class="col-6 col-md-4">
+					                <div class="border rounded p-3 text-center">
+					                    <i class="fa-solid fa-bed"></i>
+					                    <p class="mb-0">4</p>
+					                    <small class="text-muted">Bedrooms</small>
+					                </div>
+					            </div>
+
+					            <div class="col-6 col-md-4">
+					                <div class="border rounded p-3 text-center">
+					                    <i class="fa-solid fa-bath"></i>
+					                    <p class="mb-0">4</p>
+					                    <small class="text-muted">Bathrooms</small>
+					                </div>
+					            </div>
+
+					            <div class="col-6 col-md-4">
+					                <div class="border rounded p-3 text-center">
+					                    <i class="fa-solid fa-car"></i>
+					                    <p class="mb-0">3 Cars</p>
+					                    <small class="text-muted">Parking</small>
+					                </div>
+					            </div>
+
+					            <div class="col-6 col-md-4">
+					                <div class="border rounded p-3 text-center">
+					                    <i class="fa-solid fa-house"></i>
+					                    <p class="mb-0">2 Floors</p>
+					                    <small class="text-muted">Structure</small>
+					                </div>
+					            </div>
+
+					            <div class="col-6 col-md-4">
+					                <div class="border rounded p-3 text-center">
+					                    <i class="fa-solid fa-calendar"></i>
+					                    <p class="mb-0">2025</p>
+					                    <small class="text-muted">Built</small>
+					                </div>
+					            </div>
+
+					        </div>
+
+					        <hr>
+
+					        <h5>Property Details</h5>
+
+					        <p>
+					            Serene Woods Villa provides a peaceful and spacious
+					            lifestyle with thoughtfully planned interiors and
+					            comfortable private spaces. The villa is ideal for
+					            families seeking privacy, comfort and a relaxed setting.
+					        </p>
+
+					        <div class="row">
+					            <div class="col-md-6">
+					                <p><strong>Property Type:</strong> Villa</p>
+					                <p><strong>Furnishing:</strong> Fully Furnished</p>
+					            </div>
+
+					            <div class="col-md-6">
+					                <p><strong>Status:</strong> Ready to Move</p>
+					                <p><strong>Facing:</strong> North-East</p>
+					            </div>
+					        </div>
+
+					    </div>
+					</div>
+
+				</div>
+
+		      </div>
+
+		      <div class="modal-footer">
+		        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+		        <a href="contact.html" target="_blank" class="btn btn-primary">
+			        Enquire Now
+			    </a>
+		      </div>
+
+		    </div>
+		  </div>
+		</div>
+
+<!-- modal villa six end -->
+
+<!-- <button type="button"
+        class="btn btn-primary"
+        data-bs-toggle="modal"
+        data-bs-target="#exampleModalone">
+    TEST MODAL
+</button> -->
+
+<!-- Footer  -->
+		<div class="bg-dark footer mt-5">
+		    <div class="px-5">
+		        <div class="row g-4">
+
+		            <div class="col-12 col-md-12 col-lg-3 text-center">
+		                <span class="text-white" style="font-size: 32px;">
+		                    <i class="fa fa-house-tsunami text-warning"></i> ESTORA
+		                </span>
+
+		                <small class="d-block text-white" style="font-size: 12px;">
+		                    Real Estate & Property Showcase
+		                </small>
+		                
+		                <p class="text-white">
+		                	We help you find more than 
+		                	<br>just a house- we help you find  
+		                	<br>a place to call home.
+		                </p>
+		                <a href="https://www.facebook.com/" target="_blank"><i class="fa-brands fa-square-facebook text-white fs-3" target="_blank"></i></a>
+		                <a href="https://www.linkedin.com/in/khushiwankhede/" target="_blank"><i class="fa-brands fa-linkedin text-white fs-3 ms-3"></i></a>
+		                <a href="https://x.com/?lang=en-in" target="_blank"><i class="fa-brands fa-square-x-twitter text-white fs-3 ms-3" target="_blank"></i></a>
+		                <a href="https://www.instagram.com/" target="_blank"><i class="fa-brands fa-instagram text-white fs-3 ms-3"></i></a>
+		            </div>
+
+		            <div class="col-6 col-md-6 col-lg-2 text-white border-start border-secondary">
+		                <p class="fw-bold">Quick Links</p>
+		                <a href="StaticWebsite.html" class="text-decoration-none text-secondary d-block mb-2">Home</a>
+		                <a href="https://forms.gle/nivsktY9n61EztyS8" target="_blank" class="text-decoration-none text-secondary d-block mb-2">Buy</a>
+		                <a href="https://forms.gle/nivsktY9n61EztyS8" target="_blank" class="text-decoration-none text-secondary d-block mb-2">Sell</a>
+		                <a href="about.html" class="text-decoration-none text-secondary d-block mb-2">About Us</a>
+		                <a href="contact.html" target="_blank" class="text-decoration-none text-secondary d-block">Contact</a>
+		            </div>
+
+		            <div class="col-6 col-md-6 col-lg-2 text-white">
+		                <p class="fw-bold">Resources</p>
+		              
+		                <a href="guides.html" class="text-decoration-none text-secondary d-block mb-2">Guides</a>
+		                <a href="faqs.html" class="text-decoration-none text-secondary d-block mb-2">FAQs</a>
+		                <a href="termscondition.html" class="text-decoration-none text-secondary d-block mb-2">Privacy Policy</a>
+		                <a href="termscondition.html" class="text-decoration-none text-secondary d-block">Terms and Conditions</a>
+		            </div>
+
+		            <div class="col-6 col-md-6 col-lg-2 border-end border-secondary text-white">
+		                <p class="fw-bold">Property Type</p>
+		                <a href="appartmentproperty.html" class="text-decoration-none text-secondary d-block mb-2">Apartments</a>
+		                <a href="villaproperty.html" class="text-decoration-none text-secondary d-block mb-2">Villas</a>
+		                <a href="houseproperty.html" class="text-decoration-none text-secondary d-block mb-2">Houses</a>
+		                <a href="commercialproperty.html" class="text-decoration-none text-secondary d-block mb-2">Commercials</a>
+		                <a href="landproperty.html" class="text-decoration-none text-secondary d-block">Land</a>
+		            </div>
+
+		            <div class="col-6 col-md-6 col-lg-3 text-white px-5">
+		                <p class="fw-bold">Contact Us</p>
+
+		                <a href="tel:+919876543210"
+		                   class="text-decoration-none text-secondary d-block mb-2">
+		                    <i class="fa-solid fa-phone me-2"></i>
+		                    +91 98765 43210
+		                </a>
+
+		                <a href="mailto:info@estora.com"
+		                   class="text-decoration-none text-secondary d-block mb-2">
+		                    <i class="fa-solid fa-inbox me-2"></i>
+		                    info@estora.com
+		                </a>
+
+		                <a href="#"
+		                   class="text-decoration-none text-secondary d-block">
+		                    <i class="fa-solid fa-earth-americas me-2"></i>
+		                    Nagpur, Maharashtra, India
+		                </a>
+		            </div>
+
+		        </div>
+		    </div>
+		</div>
+
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>

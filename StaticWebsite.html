@@ -1,0 +1,746 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Estora</title>
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+	<!-- font awesome link -->
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+	<style>
+		body{
+			background-color: whitesmoke;
+			margin: 0;
+		}
+
+		html,
+		body {
+		    width: 100%;
+		    margin: 0;
+		    padding: 0;
+		}
+
+		.nvb:hover
+		{
+			color: goldenrod !important;
+		}
+
+		.footer {
+		    
+		    width: 100%;
+		    margin: 0;
+		    padding: 0;
+		}
+
+		.hovcard
+		{
+			transition: transform 0.3s ease, box-shadow 0.3s ease;
+		      cursor: pointer;
+		      background-color: #ffffff;
+		      border: 1px solid rgba(0, 0, 0, 0.05);
+		}
+
+		.hovcard:hover 
+		{
+		    transform: translateY(-5px);
+		    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+		}
+
+		#scrollUp
+		{
+			bottom: 20px;
+			right: 20px;
+			background-image: url("images/top.png");
+			width: 38px;
+			height:38px;
+		}
+	</style>
+
+	<script src="js/jquery.min.js"></script>
+	<script src="js/jquery.scrollUp.min.js"></script>
+	<script>
+		
+			$(function(){
+				$.scrollUp({
+					scrollDistance:250,
+					scrollSpeed:1000,
+					scrollImg:true
+				});
+			});
+		
+	</script>
+</head>
+<body>
+
+	<!-- video start -->
+	<div class="position-relative">
+
+	    <!-- Video -->
+	    <video autoplay muted loop class="w-100" style="height: 700px; object-fit: cover;">
+	        <source src="video.mp4" type="video/mp4">
+	    </video>
+
+	    <!-- Content over video -->
+	    <div class="position-absolute top-0 start-0 w-100 h-100">
+
+<!-- Navbar -->
+	        <nav class="navbar navbar-expand-lg">
+			    <div class="container">
+
+			        <!-- Logo -->
+			        <a class="navbar-brand text-white fw-bold" href="#">
+			            <span style="font-size: 32px;">
+			                <i class="fa fa-house-tsunami"></i> ESTORA
+			            </span>
+			            <small class="d-block" style="font-size: 12px;">
+			                Real Estate & Property Showcase
+			            </small>
+			        </a>
+
+			        <!-- Three-line button -->
+			        <button class="navbar-toggler bg-white"
+			                type="button"
+			                data-bs-toggle="collapse"
+			                data-bs-target="#navbarMenu"
+			                aria-controls="navbarMenu"
+			                aria-expanded="false"
+			                aria-label="Toggle navigation">
+
+			            <span class="navbar-toggler-icon"></span>
+			        </button>
+
+			        <!-- Menu -->
+			        <div class="collapse navbar-collapse" id="navbarMenu">
+
+			            <div class="navbar-nav ms-auto">
+			                <a class="nav-link text-white nvb" href="StaticWebsite.html">Home</a>
+			                <!-- <a class="nav-link text-white nvb" href="#">Properties</a> -->
+			                <div class="dropdown">
+							  <button class="btn text-white dropdown-toggle nvb mt-1 " type="button" data-bs-toggle="dropdown" aria-expanded="false">
+							    Properties
+							  </button>
+							  <ul class="dropdown-menu bg-none">
+							    <li><a class="dropdown-item nvb" href="propertytype.html">Property Type</a></li>
+							    
+							    <li><a class="dropdown-item nvb" href="ouragent.html">Our Agents</a></li>
+
+							    <li><a class="dropdown-item nvb" href="guides.html">Guides</a></li>
+							  </ul>
+							</div>
+			                <a class="nav-link text-white nvb" href="about.html">About</a>
+			                <a class="nav-link text-white nvb" target="_blank" href="contact.html">Contact</a>
+			            </div>
+
+			        </div>
+
+			    </div>
+			</nav>
+
+	        <!-- Text -->
+	        <div class="d-flex justify-content-center align-items-center h-75">
+	            <div class="text-center text-white">
+	            	<p class="lead text-white">
+	                    FIND YOUR PLACE, LIVE YOUR DREAM.
+	                </p>
+	                <h1 class="display-2 fw-bold">
+	                    Discover Spaces That <span style="color: goldenrod;">Inspire.</span>
+	                </h1>
+
+	                <p class="lead">
+	                    We help you find more than just a property-
+	                    <br><i>We help you find home</i>.
+	                </p>
+
+	                <a class="btn btn-dark px-4" href="propertytype.html">
+	                    Explore Properties
+	                </a>
+	                <a type="button" href="https://forms.gle/nivsktY9n61EztyS8" target="_blank" class="btn btn-outline-dark">
+	                	Book a Consultation
+	                </a>
+	            </div>
+	        </div>
+
+	    </div>
+	</div>
+	<!-- video end -->
+
+	<!-- Featured Properties -->
+		<div class="container mt-5">
+			 <div class="d-flex justify-content-between align-items-end mb-4">
+
+		    <!-- Section Heading -->
+		    <div class="mb-4">
+		        <span style="color: goldenrod;">FEATURED PROPERTIES</span>
+
+		        <p class="fs-2 fw-bold">
+		            Handpicked Homes <br>
+		            Just For <span style="color: goldenrod;">You.</span>
+		        </p>
+	    </div>
+
+	   <!--  <button type="button" class="btn">
+	            View All Properties
+	            <i class="fa-solid fa-arrow-right-long"></i>
+	        </button> -->
+
+	        <a class="icon-link icon-link-hover text-dark text-decoration-none" href="propertytype.html">
+			  View All Properties
+			  <svg xmlns="http://www.w3.org/2000/svg" class="bi" viewBox="0 0 16 16" aria-hidden="true">
+			    <path d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8z"/>
+			  </svg>
+			</a>
+	    </div>
+
+
+    <!-- Cards -->
+    <div class="row g-4">
+
+	        <!-- Card One -->
+	        <div class="col-12 col-md-6 col-lg-4">
+	            <div class="card h-100 p-0 hovcard">
+
+	                <img src="Homefront.jpg"
+	                     class="card-img-top"
+	                     style="height: 250px; object-fit: cover;"
+	                     alt="Modern Family Home">
+
+	                <div class="card-body">
+
+	                    <div class="d-flex justify-content-between align-items-center">
+	                        <h5 class="card-title mb-0">
+	                            Modern Family Home
+	                        </h5>
+
+	                        <span class="text-success">$750,000</span>
+	                    </div>
+
+	                    <p class="card-text mt-2">
+	                        123 Maple Street, Austin, TX
+	                    </p>
+
+	                    <div class="d-flex justify-content-between">
+	                        <span>
+	                            <i class="fa-solid fa-bed"></i> 4 Beds
+	                        </span>
+
+	                        <span>
+	                            <i class="fa-solid fa-bath"></i> 3 Baths
+	                        </span>
+
+	                        <span>
+	                            <i class="fa-solid fa-house-chimney-window"></i>
+	                            2,400 Sqft
+	                        </span>
+	                    </div>
+	                </div>
+	            </div>
+	        </div>
+
+
+	        <!-- Card Two -->
+	        <div class="col-12 col-md-6 col-lg-4">
+	            <div class="card h-100 p-0 hovcard">
+
+	                <img src="appartmentfront.jpg"
+	                     class="card-img-top"
+	                     style="height: 250px; object-fit: cover;"
+	                     alt="Luxury Apartment">
+
+	                <div class="card-body">
+
+	                    <div class="d-flex justify-content-between align-items-center">
+	                        <h5 class="card-title mb-0">
+	                            Luxury Apartment
+	                        </h5>
+
+	                        <span class="text-success">$620,000</span>
+	                    </div>
+
+	                    <p class="card-text mt-2">
+	                        456 Park Avenue, Austin, TX
+	                    </p>
+
+	                    <div class="d-flex justify-content-between">
+	                        <span>
+	                            <i class="fa-solid fa-bed"></i> 3 Beds
+	                        </span>
+
+	                        <span>
+	                            <i class="fa-solid fa-bath"></i> 2 Baths
+	                        </span>
+
+	                        <span>
+	                            <i class="fa-solid fa-house-chimney-window"></i>
+	                            1,400 Sqft
+	                        </span>
+	                    </div>
+
+	                </div>
+	            </div>
+	        </div>
+
+
+	        <!-- Card Three -->
+	        <div class="col-12 col-md-6 col-lg-4">
+	            <div class="card h-100 p-0 hovcard">
+
+	                <img src="villafront.jpg"
+	                     class="card-img-top"
+	                     style="height: 250px; object-fit: cover;"
+	                     alt="Contemporary Villa">
+
+	                <div class="card-body">
+
+	                    <div class="d-flex justify-content-between align-items-center">
+	                        <h5 class="card-title mb-0">
+	                            Contemporary Villa
+	                        </h5>
+
+	                        <span class="text-success">$1,250,000</span>
+	                    </div>
+
+	                    <p class="card-text mt-2">
+	                        789 Hillcrest Drive, Austin, TX
+	                    </p>
+
+	                    <div class="d-flex justify-content-between">
+	                        <span>
+	                            <i class="fa-solid fa-bed"></i> 5 Beds
+	                        </span>
+
+	                        <span>
+	                            <i class="fa-solid fa-bath"></i> 4 Baths
+	                        </span>
+
+	                        <span>
+	                            <i class="fa-solid fa-house-chimney-window"></i>
+	                            3,200 Sqft
+	                        </span>
+	                    </div>
+	                </div>
+	            </div>
+	        </div>
+		</div>
+	</div>
+
+	<!-- Why Choose us box -->
+	<div class="container">
+		<div class="row gx-4 gy-4 mt-5 ">
+			<div class="col-12 col-md-6 col-lg-4">
+				<small style="color:goldenrod;">Why Choose Us</small>
+				<p class="display-6 mb-0">We Make Real Estate 
+					<br>Simple & <i style="color:goldenrod;">Rewarding</i>
+				</p>
+				<br>
+				<small>From Finding your dream home to closing deal,
+					<br>we're with you every step of the way.
+				</small>
+				<br>
+				<a href="about.html" class="btn btn-dark mt-2">
+				    LEARN MORE ABOUT US
+				</a>
+			</div>
+
+			<div class="col-12 col-md-6 col-lg-2">
+			<div class="text-center bg-white py-4 rounded-4">
+				<i class="fa-brands fa-google-scholar d-block fs-1"></i>
+				<br>
+				<b>Expert Guidance</b>
+				<br>
+				<small>Our Experience agents<br>
+					   provide local knowledge<br>
+					   and expert advice.
+				</small>
+			</div>
+			</div>
+
+			<div class="col-12 col-md-6 col-lg-2">
+			<div class="text-center bg-white rounded-4 py-4">
+				<i class="fa-solid fa-location-dot d-block fs-1"></i>
+				<br>
+				<b>Prime Location</b>
+				<br>
+				<small>
+					Access exclusive
+					<br>listing in the most
+					<br>desirable area.
+				</small>
+			</div>
+			</div>
+
+			<div class="col-12 col-md-6 col-lg-2">
+			<div class="text-center bg-white rounded-4 py-4">
+				<i class="fa-solid fa-paper-plane d-block fs-1"></i>
+				<br>
+					<b>Seamless Process</b>
+					<br>
+					<small>
+						We make buying, selling,
+						<br>or renting smooth and 
+						<br>stress-free.
+					</small>
+				</div>
+			</div>	
+
+			<div class="col-12 col-md-6 col-lg-2">
+			<div class="text-center bg-white rounded-4 py-4">
+				<i class="fa-solid fa-hand-holding-heart d-block fs-1"></i>
+				<br>
+					<b>Trusted by Clients</b>
+					<br>
+					<small>
+						A track record of
+						<br>happy cllients and
+						<br>successful deals.
+					</small>
+				</div>	
+			</div>		
+	</div>
+
+ <!-- Happy Clients Box -->
+	<div class="container happy-clients mt-5 rounded-4 bg-black">
+	    <div class="row text-white text-center py-4 mb-4">
+
+	        <div class="col-12 col-md-6 col-lg-3 client-item border-end border-secondary">
+	            <b class="fs-5">250+</b>
+	            <br>
+	            <b>Property Sold</b>
+	            <br>
+	            <span>Successfully closing deals that matter</span>
+	        </div>
+
+	        <div class="col-12 col-md-6 col-lg-3 client-item border-end border-secondary">
+	            <b class="fs-5">15+</b>
+	            <br>
+	            <b>Years Experience</b>
+	            <br>
+	            <span>Local expertise you can rely on</span>
+	        </div>
+
+	        <div class="col-12 col-md-6 col-lg-3 client-item border-end border-secondary">
+	            <b class="fs-5">120+</b>
+	            <br>
+	            <b>Happy Clients</b>
+	            <br>
+	            <span>Building lasting relationships built on trust</span>
+	        </div>
+
+	        <div class="col-12 col-md-6 col-lg-3 client-item">
+	            <b class="fs-5">20+</b>
+	            <br>
+	            <b>Locations</b>
+	            <br>
+	            <span>Across the city and growing every day</span>
+	        </div>
+	    </div>
+	</div>
+
+	<!-- About front page Estora -->
+	<div class="container">
+		<div class="row g-4">
+			<div class="col-12 col-md-6 col-lg-6 ">
+				<img src="abt2.jpg" class="img-fluid w-100 rounded-3 " style="height: 450px; object-fit: cover;">
+			</div>
+			<div class="col-12 col-md-6 col-lg-5">
+				<div class="p-4">
+
+				<p class="mb-0" style="color:goldenrod;">
+					ABOUT ESTORA
+				</p>
+				<p class="fs-1 mt-0">
+					Your Trusted Partner
+					<br>
+					in Real Estate
+				</p>
+				<small>
+					Your home should be more than just a beautiful address — it should feel like you.
+					<br>
+					At Estora, we bring together standout properties, real local insights, and a hassle-free experience to help you find a space that matches your lifestyle and your next big move.
+					<br>
+					Find the space. Feel the vibe. Make it yours.
+					<br>
+					<i class="fa-solid fa-circle-check"></i> Personalized Service
+					<br>
+					<i class="fa-solid fa-circle-check"></i> Market Expertise
+					<br>
+					<i class="fa-solid fa-circle-check"></i> integrity & Transparency
+				</small>
+				</div>
+			</div>
+		</div>
+	</div>
+
+<!-- Subscribe container -->
+	<div class="container mt-5 rounded-4" style="background-color:#F8F1E8;">
+		<div class="row g-4">
+			<div class="col-6 col-md-6 col-lg-1 d-flex align-items-center justify-content-center">
+				<div class="text-center d-flex align-items-center justify-content-center" style="background-color:goldenrod; width: 70px; height: 70px; border-radius: 50%;">
+					<i class="fa-regular fa-envelope fs-1"></i>
+				</div>
+			</div>
+
+			<div class="col-6 col-md-6 col-lg-6 text-dark">
+				<p class="fs-2 mb-0">
+					Stay Updated with New Listings
+					<br>and Market Insights.
+				</p>
+				<small>Subscribe to get exclusive updates straight to your inbox</small>				
+			</div>
+
+			<div class="col-12 col-md-12 col-lg-5 d-flex align-items-center justify-content-center">
+				<div class="input-group mb-3">
+				  <input type="email" class="form-control" placeholder="Enter your email" aria-label="Email" aria-describedby="button-addon2" required/>
+				  <button class="btn btn-outline-secondary" style="background-color: goldenrod;" type="button" id="button-addon2">SUBSCRIBE</button>
+				</div>
+			</div>
+		</div>
+	</div>	
+
+<!-- Testimonials -->
+		<div class="container mb-5">
+		<div class="py-5 bg-light mt-5">
+		    
+
+		        <!-- Heading -->
+		        <div class="text-center mb-5">
+		            <p class="text-secondary mb-1">TESTIMONIALS</p>
+		            <h2 class="fw-bold">What Our Clients Say</h2>
+		            <p class="text-muted">
+		                Real experiences from people who found their perfect space with Estora.
+		            </p>
+		        </div>
+
+		        <!-- Carousel -->
+		        <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel">
+
+		            <div class="carousel-inner">
+
+		                <!-- Testimonial 1 -->
+		                <div class="carousel-item active">
+		                    <div class="row justify-content-center">
+		                        <div class="col-lg-8">
+
+		                            <div class="card border-0 shadow-sm p-4 text-center">
+		                                
+		                                <img src="person1.jpg"
+		                                     class="rounded-circle mx-auto mb-3"
+		                                     width="80"
+		                                     height="80"
+		                                     style="object-fit: cover;">
+
+		                                <div class="text-warning mb-3">
+		                                    ★ ★ ★ ★ ★
+		                                </div>
+
+		                                <p class="text-muted fs-5">
+		                                    "Estora made the entire property-search experience
+		                                    incredibly simple. The team understood exactly
+		                                    what I was looking for."
+		                                </p>
+
+		                                <h5 class="fw-bold mb-1">Ananya Patel</h5>
+		                                <small class="text-secondary">Home Buyer</small>
+
+		                            </div>
+
+		                        </div>
+		                    </div>
+		                </div>
+
+
+		                <!-- Testimonial 2 -->
+		                <div class="carousel-item">
+		                    <div class="row justify-content-center">
+		                        <div class="col-lg-8">
+
+		                            <div class="card border-0 shadow-sm p-4 text-center">
+
+		                                <img src="person2.jpg"
+		                                     class="rounded-circle mx-auto mb-3"
+		                                     width="80"
+		                                     height="80"
+		                                     style="object-fit: cover;">
+
+		                                <div class="text-warning mb-3">
+		                                    ★ ★ ★ ★ ★
+		                                </div>
+
+		                                <p class="text-muted fs-5">
+		                                    "From exploring properties to making the final
+		                                    decision, everything felt smooth and transparent.
+		                                    Truly impressed with the service."
+		                                </p>
+
+		                                <h5 class="fw-bold mb-1">Arav Sharma</h5>
+		                                <small class="text-secondary">Property Owner</small>
+
+		                            </div>
+
+		                        </div>
+		                    </div>
+		                </div>
+
+
+		                <!-- Testimonial 3 -->
+		                <div class="carousel-item">
+		                    <div class="row justify-content-center">
+		                        <div class="col-lg-8">
+
+		                            <div class="card border-0 shadow-sm p-4 text-center">
+
+		                                <img src="person3.jpg"
+		                                     class="rounded-circle mx-auto mb-3"
+		                                     width="80"
+		                                     height="80"
+		                                     style="object-fit: cover;">
+
+		                                <div class="text-warning mb-3">
+		                                    ★ ★ ★ ★ ★
+		                                </div>
+
+		                                <p class="text-muted fs-5">
+		                                    "Beautiful properties, honest guidance and a
+		                                    genuinely helpful team. Estora turned our dream
+		                                    of owning a home into reality."
+		                                </p>
+
+		                                <h5 class="fw-bold mb-1">Suzzain Mehta</h5>
+		                                <small class="text-secondary">Home Owner</small>
+
+		                            </div>
+
+		                        </div>
+		                    </div>
+		                </div>
+
+		            </div>
+
+
+		            <!-- Previous Button -->
+		            <button class="carousel-control-prev"
+		                    type="button"
+		                    data-bs-target="#testimonialCarousel"
+		                    data-bs-slide="prev">
+
+		                <span class="carousel-control-prev-icon bg-dark rounded-circle p-3"></span>
+
+		            </button>
+
+
+		            <!-- Next Button -->
+		            <button class="carousel-control-next"
+		                    type="button"
+		                    data-bs-target="#testimonialCarousel"
+		                    data-bs-slide="next">
+
+		                <span class="carousel-control-next-icon bg-dark rounded-circle p-3"></span>
+
+		            </button>
+
+
+		            <!-- Indicators -->
+		            <div class="carousel-indicators position-relative mt-4">
+
+		                <button type="button"
+		                        data-bs-target="#testimonialCarousel"
+		                        data-bs-slide-to="0"
+		                        class="active"></button>
+
+		                <button type="button"
+		                        data-bs-target="#testimonialCarousel"
+		                        data-bs-slide-to="1"></button>
+
+		                <button type="button"
+		                        data-bs-target="#testimonialCarousel"
+		                        data-bs-slide-to="2"></button>
+
+		            </div>
+
+		        </div>
+
+		    </div>
+		</div>
+	</div>
+<!-- Footer  -->
+		<div class="bg-dark footer">
+		    <div class="px-5">
+		        <div class="row g-4">
+
+		            <div class="col-12 col-md-12 col-lg-3 text-center">
+		                <span class="text-white" style="font-size: 32px;">
+		                    <i class="fa fa-house-tsunami text-warning"></i> ESTORA
+		                </span>
+
+		                <small class="d-block text-white" style="font-size: 12px;">
+		                    Real Estate & Property Showcase
+		                </small>
+		                
+		                <p class="text-white">
+		                	We help you find more than 
+		                	<br>just a house- we help you find  
+		                	<br>a place to call home.
+		                </p>
+		                <a href="https://www.facebook.com/" target="_blank"><i class="fa-brands fa-square-facebook text-white fs-3" target="_blank"></i></a>
+		                <a href="https://www.linkedin.com/in/khushiwankhede/" target="_blank"><i class="fa-brands fa-linkedin text-white fs-3 ms-3"></i></a>
+		                <a href="https://x.com/?lang=en-in" target="_blank"><i class="fa-brands fa-square-x-twitter text-white fs-3 ms-3" target="_blank"></i></a>
+		                <a href="https://www.instagram.com/" target="_blank"><i class="fa-brands fa-instagram text-white fs-3 ms-3"></i></a>
+		            </div>
+
+		            <div class="col-6 col-md-6 col-lg-2 text-white border-start border-secondary">
+		                <p class="fw-bold">Quick Links</p>
+		                <a href="StaticWebsite.html" class="text-decoration-none text-secondary d-block mb-2">Home</a>
+		                <a href="https://forms.gle/nivsktY9n61EztyS8" target="_blank" class="text-decoration-none text-secondary d-block mb-2">Buy</a>
+		                <a href="https://forms.gle/nivsktY9n61EztyS8" target="_blank" class="text-decoration-none text-secondary d-block mb-2">Sell</a>
+		                <a href="about.html" class="text-decoration-none text-secondary d-block mb-2">About Us</a>
+		                <a href="contact.html" target="_blank" class="text-decoration-none text-secondary d-block">Contact</a>
+		            </div>
+
+		            <div class="col-6 col-md-6 col-lg-2 text-white">
+		                <p class="fw-bold">Resources</p>
+		                
+		                <a href="guides.html" class="text-decoration-none text-secondary d-block mb-2">Guides</a>
+		                <a href="faqs.html" class="text-decoration-none text-secondary d-block mb-2">FAQs</a>
+		                <a href="termscondition.html" class="text-decoration-none text-secondary d-block mb-2">Privacy Policy</a>
+		                <a href="termscondition.html" class="text-decoration-none text-secondary d-block">Terms and Conditions</a>
+		            </div>
+
+		            <div class="col-6 col-md-6 col-lg-2 border-end border-secondary text-white">
+		                <p class="fw-bold">Property Type</p>
+		                <a href="appartmentproperty.html" class="text-decoration-none text-secondary d-block mb-2">Apartments</a>
+		                <a href="villaproperty.html" class="text-decoration-none text-secondary d-block mb-2">Villas</a>
+		                <a href="houseproperty.html" class="text-decoration-none text-secondary d-block mb-2">Houses</a>
+		                <a href="commercialproperty.html" class="text-decoration-none text-secondary d-block mb-2">Commercials</a>
+		                <a href="landproperty.html" class="text-decoration-none text-secondary d-block">Land</a>
+		            </div>
+
+		            <div class="col-6 col-md-6 col-lg-3 text-white px-5">
+		                <p class="fw-bold">Contact Us</p>
+
+		                <a href="tel:+919876543210"
+		                   class="text-decoration-none text-secondary d-block mb-2">
+		                    <i class="fa-solid fa-phone me-2"></i>
+		                    +91 98765 43210
+		                </a>
+
+		                <a href="mailto:info@estora.com"
+		                   class="text-decoration-none text-secondary d-block mb-2">
+		                    <i class="fa-solid fa-inbox me-2"></i>
+		                    info@estora.com
+		                </a>
+
+		                <a href="#"
+		                   class="text-decoration-none text-secondary d-block">
+		                    <i class="fa-solid fa-earth-americas me-2"></i>
+		                    Nagpur, Maharashtra, India
+		                </a>
+		            </div>
+
+		        </div>
+		    </div>
+		</div>
+	
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>

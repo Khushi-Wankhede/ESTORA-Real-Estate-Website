@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+
+	<!-- font awesome link -->
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+	<style>
+		body{
+			background-color: whitesmoke;
+		}
+		.nvb:hover
+		{
+			color: goldenrod !important;
+		}
+
+
+		.hovcard
+		{
+			transition: transform 0.3s ease, box-shadow 0.3s ease;
+		      cursor: pointer;
+		      background-color: #ffffff;
+		      border: 1px solid rgba(0, 0, 0, 0.05);
+		}
+
+		.hovcard:hover 
+		{
+		    transform: translateY(-5px);
+		    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+		}
+
+		#scrollUp
+		{
+			bottom: 20px;
+			right: 20px;
+			background-image: url("images/top.png");
+			width: 38px;
+			height:38px;
+		}
+	</style>
+
+	<script src="js/jquery.min.js"></script>
+	<script src="js/jquery.scrollUp.min.js"></script>
+	<script>
+		
+			$(function(){
+				$.scrollUp({
+					scrollDistance:250,
+					scrollSpeed:1000,
+					scrollImg:true
+				});
+			});
+		
+	</script>
+</head>
+<body>
+	<div class="position-relative " 
+	style="background-image: url('contactphoto.png');
+			background-size: cover;
+			background-position: center;
+			height: 250px;">
+<!-- navbar -->
+
+	<nav class="navbar navbar-expand-lg ">
+			    <div class="container">
+
+			        <!-- Logo -->
+			        <a class="navbar-brand text-white fw-bold" href="#">
+			            <span style="font-size: 32px;">
+			                <i class="fa fa-house-tsunami" style="color: goldenrod;"></i> ESTORA
+			            </span>
+			            <small class="d-block" style="font-size: 12px;">
+			                Real Estate & Property Showcase
+			            </small>
+			        </a>
+
+			        <!-- Three-line button -->
+			        <button class="navbar-toggler bg-white"
+			                type="button"
+			                data-bs-toggle="collapse"
+			                data-bs-target="#navbarMenu"
+			                aria-controls="navbarMenu"
+			                aria-expanded="false"
+			                aria-label="Toggle navigation">
+
+			            <span class="navbar-toggler-icon text-white"></span>
+			        </button>
+
+			        <!-- Menu -->
+			        <div class="collapse navbar-collapse" id="navbarMenu">
+
+			            <div class="navbar-nav ms-auto">
+			                <a class="nav-link text-white nvb" href="StaticWebsite.html">Home</a>
+			                <!-- <a class="nav-link text-white nvb" href="#">Properties</a> -->
+			                <div class="dropdown">
+							  <button class="btn text-white dropdown-toggle nvb" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+							    Properties
+							  </button>
+							  <ul class="dropdown-menu bg-none">
+							    <li><a class="dropdown-item nvb" href="propertytype.html">Property Type</a></li>
+							    
+							    <li><a class="dropdown-item nvb" href="ouragent.html">Our Agents</a></li>
+
+							    <li><a class="dropdown-item nvb" href="guides.html">Guides</a></li>
+							  </ul>
+							</div>
+			                <a class="nav-link text-white nvb" href="about.html">About</a>
+			                <a class="nav-link text-white nvb" href="contact.html">Contact</a>
+			            </div>
+			    	</div>
+				</nav>
+			</div>
+
+<!-- text -->
+			<div class="text-center my-3">
+			    <h2 >Explore Property Types</h2>
+			    <small><i>Find the right property type that matches your lifestyle, needs, and investment goals.</i></small>
+			</div>
+
+<!-- cards start -->
+			<div class="container mt-3">
+				<div class="row g-4">
+<!-- card one -->
+					<div class="col-12 col-md-4 col-lg-4">
+						<div class="card h-100 p-0 hovcard">
+
+			                <img src="Homefront.jpg"
+			                     class="card-img-top"
+			                     style="height: 250px; object-fit: cover;"
+			                     alt="House">
+
+			                <div class="card-body">
+			                	<div class="d-flex justify-content-between">
+				                	<div>
+					                    <h5 class="card-title mb-0">
+					                       Houses
+					                    </h5>
+					                    <p class="card-text">
+					                        Find your dream house
+					                    </p>
+				                    </div>
+			                    <a class="text-dark" href="houseproperty.html" target="_blank">
+			                    	<i class="fa-solid fa-circle-arrow-right icon-link icon-link-hover" style="font-size:35px;"></i>
+			                    </a>
+			                    </div>
+			                </div>
+			            </div>
+			        </div>
+
+			        <!-- Card Two -->
+			        <div class="col-12 col-md-6 col-lg-4">
+			            <div class="card h-100 p-0 hovcard">
+
+			                <img src="appartmentfront.jpg"
+			                     class="card-img-top"
+			                     style="height: 250px; object-fit: cover;"
+			                     alt="Luxury Apartment">
+
+			                <div class="card-body">
+			                	<div class="d-flex justify-content-between">
+				                	<div>
+					                    <h5 class="card-title mb-0">
+					                       Apartments
+					                    </h5>
+					                    <p class="card-text">
+					                        Model living spaces
+					                    </p>
+				                    </div>
+			                    
+			                    	<a class="text-dark" href="appartmentproperty.html" target="_blank">
+			                    		<i class="fa-solid fa-circle-arrow-right icon-link icon-link-hover" style="font-size:35px;"></i>
+			                    	</a>
+			                    </div>
+			                </div>
+			            </div>
+			        </div>
+
+
+			        <!-- Card Three -->
+			        <div class="col-12 col-md-6 col-lg-4">
+			            <div class="card h-100 p-0 hovcard">
+
+			                <img src="villafront.jpg"
+			                     class="card-img-top"
+			                     style="height: 250px; object-fit: cover;"
+			                     alt="Contemporary Villas">
+
+			                <div class="card-body">
+			                	<div class="d-flex justify-content-between">
+				                	<div>
+					                    <h5 class="card-title mb-0">
+					                       Villas
+					                    </h5>
+					                    <p class="card-text">
+					                        Luxury redefine
+					                    </p>
+				                    </div>
+			                    
+			                    	<a class="text-dark" href="villaproperty.html" target="_blank">
+			                    		<i class="fa-solid fa-circle-arrow-right icon-link icon-link-hover" style="font-size:35px;"></i>
+			                    	</a>
+			                    </div>
+			                </div>
+			            </div>
+			        </div>
+				</div>
+
+				<div class="row g-4 mt-3">
+					<div class="col-12 col-md-6 col-lg-4">
+			            <div class="card h-100 p-0 hovcard">
+
+			                <img src="commercialprop.jpeg"
+			                     class="card-img-top"
+			                     style="height: 250px; object-fit: cover;"
+			                     alt="Commercial">
+
+			                <div class="card-body">
+			                	<div class="d-flex justify-content-between">
+				                	<div>
+					                    <h5 class="card-title mb-0">
+					                       Commercial
+					                    </h5>
+					                    <p class="card-text">
+					                        Spaces for your business
+					                    </p>
+				                    </div>
+			                    
+			                    	<a class="text-dark" href="commercialproperty.html" target="_blank">
+			                    		<i class="fa-solid fa-circle-arrow-right icon-link icon-link-hover" style="font-size:35px;"></i>
+			                    	</a>
+			                    </div>
+			                </div>
+			            </div>
+			        </div>
+			        <div class="col-12 col-md-6 col-lg-4">
+			            <div class="card h-100 p-0 hovcard">
+
+			                <img src="landprop.jpeg"
+			                     class="card-img-top"
+			                     style="height: 250px; object-fit: cover;"
+			                     alt="Plot & Land">
+
+			                <div class="card-body">
+			                	<div class="d-flex justify-content-between">
+				                	<div>
+					                    <h5 class="card-title mb-0">
+					                       Plot & Land
+					                    </h5>
+					                    <p class="card-text">
+					                        Ideal plots for investments
+					                    </p>
+				                    </div>
+			                    
+			                    	<a class="text-dark" href="landproperty.html" target="_blank">
+			                    		<i class="fa-solid fa-circle-arrow-right icon-link icon-link-hover" style="font-size:35px;"></i>
+			                    	</a>
+			                    </div>
+			                </div>
+			            </div>
+			        </div>
+				</div>
+			</div>
+
+<!-- Footer  -->
+		<div class="bg-dark footer mt-5">
+		    <div class="px-5">
+		        <div class="row g-4">
+
+		            <div class="col-12 col-md-12 col-lg-3 text-center">
+		                <span class="text-white" style="font-size: 32px;">
+		                    <i class="fa fa-house-tsunami text-warning"></i> ESTORA
+		                </span>
+
+		                <small class="d-block text-white" style="font-size: 12px;">
+		                    Real Estate & Property Showcase
+		                </small>
+		                
+		                <p class="text-white">
+		                	We help you find more than 
+		                	<br>just a house- we help you find  
+		                	<br>a place to call home.
+		                </p>
+		                <a href="https://www.facebook.com/" target="_blank"><i class="fa-brands fa-square-facebook text-white fs-3" target="_blank"></i></a>
+		                <a href="https://www.linkedin.com/in/khushiwankhede/" target="_blank"><i class="fa-brands fa-linkedin text-white fs-3 ms-3"></i></a>
+		                <a href="https://x.com/?lang=en-in" target="_blank"><i class="fa-brands fa-square-x-twitter text-white fs-3 ms-3" target="_blank"></i></a>
+		                <a href="https://www.instagram.com/" target="_blank"><i class="fa-brands fa-instagram text-white fs-3 ms-3"></i></a>
+		            </div>
+
+		            <div class="col-6 col-md-6 col-lg-2 text-white border-start border-secondary">
+		                <p class="fw-bold">Quick Links</p>
+		                <a href="StaticWebsite.html" class="text-decoration-none text-secondary d-block mb-2">Home</a>
+		                <a href="https://forms.gle/nivsktY9n61EztyS8" target="_blank" class="text-decoration-none text-secondary d-block mb-2">Buy</a>
+		                <a href="https://forms.gle/nivsktY9n61EztyS8" target="_blank" class="text-decoration-none text-secondary d-block mb-2">Sell</a>
+		                <a href="about.html" class="text-decoration-none text-secondary d-block mb-2">About Us</a>
+		                <a href="contact.html" target="_blank" class="text-decoration-none text-secondary d-block">Contact</a>
+		            </div>
+
+		            <div class="col-6 col-md-6 col-lg-2 text-white">
+		                <p class="fw-bold">Resources</p>
+		                
+		                <a href="guides.html" class="text-decoration-none text-secondary d-block mb-2">Guides</a>
+		                <a href="faqs.html" class="text-decoration-none text-secondary d-block mb-2">FAQs</a>
+		                <a href="termscondition.html" class="text-decoration-none text-secondary d-block mb-2">Privacy Policy</a>
+		                <a href="termscondition.html" class="text-decoration-none text-secondary d-block">Terms and Conditions</a>
+		            </div>
+
+		            <div class="col-6 col-md-6 col-lg-2 border-end border-secondary text-white">
+		                <p class="fw-bold">Property Type</p>
+		                <a href="appartmentproperty.html" class="text-decoration-none text-secondary d-block mb-2">Apartments</a>
+		                <a href="villaproperty.html" class="text-decoration-none text-secondary d-block mb-2">Villas</a>
+		                <a href="houseproperty.html" class="text-decoration-none text-secondary d-block mb-2">Houses</a>
+		                <a href="commercialproperty.html" class="text-decoration-none text-secondary d-block mb-2">Commercial</a>
+		                <a href="landproperty.html" class="text-decoration-none text-secondary d-block">Land</a>
+		            </div>
+
+		            <div class="col-6 col-md-6 col-lg-3 text-white px-5">
+		                <p class="fw-bold">Contact Us</p>
+
+		                <a href="tel:+919876543210"
+		                   class="text-decoration-none text-secondary d-block mb-2">
+		                    <i class="fa-solid fa-phone me-2"></i>
+		                    +91 98765 43210
+		                </a>
+
+		                <a href="mailto:info@estora.com"
+		                   class="text-decoration-none text-secondary d-block mb-2">
+		                    <i class="fa-solid fa-inbox me-2"></i>
+		                    info@estora.com
+		                </a>
+
+		                <a href="#"
+		                   class="text-decoration-none text-secondary d-block">
+		                    <i class="fa-solid fa-earth-americas me-2"></i>
+		                    Nagpur, Maharashtra, India
+		                </a>
+		            </div>
+
+		        </div>
+		    </div>
+		</div>
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
