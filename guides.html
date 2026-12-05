@@ -1,0 +1,1063 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+
+	<!-- font awesome link -->
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+	<style>
+		body{
+			background-color: whitesmoke;
+		}
+		.nvb:hover
+		{
+			color: goldenrod !important;
+		}
+
+        .guide-card {
+            border: none;
+            transition: 0.3s;
+        }
+
+        .guide-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        .guide-icon {
+            font-size: 40px;
+            color: #b8860b;
+        }
+
+        .guide-btn {
+            background-color: #b8860b;
+            color: white;
+            border: none;
+        }
+
+        .guide-btn:hover {
+            background-color: #8f6b08;
+            color: white;
+        }
+
+        .modal-header {
+            background-color: #212529;
+            color: white;
+        }
+
+        .modal-header .btn-close {
+            filter: invert(1);
+        }
+
+        .modal-title {
+            color: white;
+        }
+
+        .guide-heading {
+            color: #b8860b;
+            font-weight: 600;
+        }
+
+        #scrollUp
+		{
+			bottom: 20px;
+			right: 20px;
+			background-image: url("images/top.png");
+			width: 38px;
+			height:38px;
+		}
+	</style>
+
+	<script src="js/jquery.min.js"></script>
+	<script src="js/jquery.scrollUp.min.js"></script>
+	<script>
+		
+			$(function(){
+				$.scrollUp({
+					scrollDistance:250,
+					scrollSpeed:1000,
+					scrollImg:true
+				});
+			});
+		
+	</script>
+</head>
+<body>
+	<div class="position-relative " 
+	style="background-image: url('contactphoto.png');
+			background-size: cover;
+			background-position: center;
+			height: 250px;">
+<!-- navbar -->
+
+	<nav class="navbar navbar-expand-lg ">
+			    <div class="container">
+
+			        <!-- Logo -->
+			        <a class="navbar-brand text-white fw-bold" href="#">
+			            <span style="font-size: 32px;">
+			                <i class="fa fa-house-tsunami" style="color: goldenrod;"></i> ESTORA
+			            </span>
+			            <small class="d-block" style="font-size: 12px;">
+			                Real Estate & Property Showcase
+			            </small>
+			        </a>
+
+			        <!-- Three-line button -->
+			        <button class="navbar-toggler bg-white"
+			                type="button"
+			                data-bs-toggle="collapse"
+			                data-bs-target="#navbarMenu"
+			                aria-controls="navbarMenu"
+			                aria-expanded="false"
+			                aria-label="Toggle navigation">
+
+			            <span class="navbar-toggler-icon text-white"></span>
+			        </button>
+
+			        <!-- Menu -->
+			        <div class="collapse navbar-collapse" id="navbarMenu">
+
+			            <div class="navbar-nav ms-auto">
+			                <a class="nav-link text-white nvb" href="StaticWebsite.html">Home</a>
+			                <!-- <a class="nav-link text-white nvb" href="#">Properties</a> -->
+			                <div class="dropdown">
+							  <button class="btn text-white dropdown-toggle nvb" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+							    Properties
+							  </button>
+							  <ul class="dropdown-menu bg-none">
+							    <li><a class="dropdown-item nvb" href="propertytype.html">Property Type</a></li>
+							    
+							    <li><a class="dropdown-item nvb" href="ouragent.html">Our Agents</a></li>
+
+							    <li><a class="dropdown-item nvb" href="guides.html">Guides</a></li>
+							  </ul>
+							</div>
+			                <a class="nav-link text-white nvb" href="about.html">About</a>
+			                <a class="nav-link text-white nvb" href="contact.html">Contact</a>
+			            </div>
+			    	</div>
+				</nav>
+			</div>
+
+
+
+<!--PAGE HEADER -->
+
+	<div class="container">
+
+	    <div class="container text-center">
+
+	        <h2>
+	            Property <span style="color:goldenrod;">Guides</span>
+	        </h2>
+
+	    </div>
+
+	</div>
+
+
+
+<!-- INTRODUCTION -->
+
+	<div class="container">
+
+	    <div class="text-center mb-5">
+
+	        <h2 class="fw-bold">
+	            Your Guide to Better Property Decisions
+	        </h2>
+
+	        <p class="text-muted mx-auto" style="max-width: 750px;">
+	        	<i>
+	            Whether you are buying, selling, or simply exploring the
+	            real estate market, our guides provide useful information
+	            to help you understand the process and make informed decisions.
+	        </i>
+	        </p>
+
+	    </div>
+
+
+
+<!-- GUIDE CARDS -->
+
+    <div class="row g-4">
+
+
+<!-- GUIDE 1 -->
+
+        <div class="col-12 col-md-6 col-lg-4">
+
+            <div class="card guide-card h-100 p-4">
+
+                <div class="guide-icon mb-3">
+                    🏠
+                </div>
+
+                <h4 class="fw-bold">
+                    Buying a Property
+                </h4>
+
+                <p class="text-muted">
+                    Learn about choosing the right location,
+                    planning your budget, checking the property,
+                    and understanding the basic buying process.
+                </p>
+
+                <button type="button"
+                        class="btn guide-btn mt-auto"
+                        data-bs-toggle="modal"
+                        data-bs-target="#buyingModal">
+
+                    Read Guide
+
+                </button>
+
+            </div>
+
+        </div>
+
+
+
+<!-- GUIDE 2 -->
+
+        <div class="col-12 col-md-6 col-lg-4">
+
+            <div class="card guide-card h-100 p-4">
+
+                <div class="guide-icon mb-3">
+                    💰
+                </div>
+
+                <h4 class="fw-bold">
+                    Selling Your Property
+                </h4>
+
+                <p class="text-muted">
+                    Learn how to prepare your property,
+                    understand its market value, present it
+                    effectively, and make the selling process smoother.
+                </p>
+
+                <button type="button"
+                        class="btn guide-btn mt-auto"
+                        data-bs-toggle="modal"
+                        data-bs-target="#sellingModal">
+
+                    Read Guide
+
+                </button>
+
+            </div>
+
+        </div>
+
+
+
+<!-- GUIDE 3 -->
+
+        <div class="col-12 col-md-6 col-lg-4">
+
+            <div class="card guide-card h-100 p-4">
+
+                <div class="guide-icon mb-3">
+                    📍
+                </div>
+
+                <h4 class="fw-bold">
+                    Choosing the Right Location
+                </h4>
+
+                <p class="text-muted">
+                    Understand the important factors such as
+                    connectivity, nearby facilities, neighborhood
+                    environment, and future development.
+                </p>
+
+                <button type="button"
+                        class="btn guide-btn mt-auto"
+                        data-bs-toggle="modal"
+                        data-bs-target="#locationModal">
+
+                    Read Guide
+
+                </button>
+
+            </div>
+
+        </div>
+
+
+
+<!-- GUIDE 4 -->
+
+        <div class="col-12 col-md-6 col-lg-4">
+
+            <div class="card guide-card h-100 p-4">
+
+                <div class="guide-icon mb-3">
+                    🏢
+                </div>
+
+                <h4 class="fw-bold">
+                    Understanding Property Types
+                </h4>
+
+                <p class="text-muted">
+                    Explore houses, villas, apartments, and
+                    commercial spaces to understand which property
+                    type may suit your requirements.
+                </p>
+
+                <a class="btn guide-btn mt-auto" href="propertytype.html">
+
+                    Explore Types
+
+                </a>
+
+            </div>
+
+        </div>
+
+
+
+<!-- GUIDE 5 -->
+
+	        <div class="col-12 col-md-6 col-lg-4">
+
+	            <div class="card guide-card h-100 p-4">
+
+	                <div class="guide-icon mb-3">
+	                    🔍
+	                </div>
+
+	                <h4 class="fw-bold">
+	                    Property Viewing Checklist
+	                </h4>
+
+	                <p class="text-muted">
+	                    Know what to check during a property visit,
+	                    including condition, lighting, ventilation,
+	                    surroundings, and accessibility.
+	                </p>
+
+	                <button type="button"
+	                        class="btn guide-btn mt-auto"
+	                        data-bs-toggle="modal"
+	                        data-bs-target="#checklistModal">
+
+	                    View Checklist
+
+	                </button>
+
+	            </div>
+
+	        </div>
+
+
+
+	        <!-- GUIDE 6 -->
+
+	        <div class="col-12 col-md-6 col-lg-4">
+
+	            <div class="card guide-card h-100 p-4">
+
+	                <div class="guide-icon mb-3">
+	                    📄
+	                </div>
+
+	                <h4 class="fw-bold">
+	                    Understanding Property Documents
+	                </h4>
+
+	                <p class="text-muted">
+	                    Learn about the basic documents and information
+	                    you should review before proceeding with a
+	                    property transaction.
+	                </p>
+
+	                <button type="button"
+	                        class="btn guide-btn mt-auto"
+	                        data-bs-toggle="modal"
+	                        data-bs-target="#documentsModal">
+
+	                    Learn More
+
+	                </button>
+
+	            </div>
+
+	        </div>
+
+	    </div>
+
+	</div>
+
+
+
+<!-- BUYING MODAL -->
+
+		<div class="modal fade" id="buyingModal" tabindex="-1">
+
+		    <div class="modal-dialog modal-lg modal-dialog-centered">
+
+		        <div class="modal-content">
+
+		            <div class="modal-header">
+
+		                <h4 class="modal-title">
+		                    Buying a Property
+		                </h4>
+
+		                <button type="button"
+		                        class="btn-close"
+		                        data-bs-dismiss="modal">
+		                </button>
+
+		            </div>
+
+		            <div class="modal-body">
+
+		                <h5 class="guide-heading">
+		                    1. Decide Your Budget
+		                </h5>
+
+		                <p>
+		                    Determine how much you are comfortable spending.
+		                    Consider the property price as well as additional
+		                    expenses related to the purchase.
+		                </p>
+
+		                <h5 class="guide-heading">
+		                    2. Choose the Right Location
+		                </h5>
+
+		                <p>
+		                    Consider connectivity, schools, hospitals,
+		                    shopping areas, transportation, and future
+		                    development before choosing a location.
+		                </p>
+
+		                <h5 class="guide-heading">
+		                    3. Visit the Property
+		                </h5>
+
+		                <p>
+		                    Visit the property personally and check its
+		                    condition, space, lighting, ventilation,
+		                    surroundings, and accessibility.
+		                </p>
+
+		                <h5 class="guide-heading">
+		                    4. Review the Documents
+		                </h5>
+
+		                <p>
+		                    Make sure the important property documents
+		                    and ownership details are available and
+		                    properly reviewed.
+		                </p>
+
+		                <h5 class="guide-heading">
+		                    5. Make an Informed Decision
+		                </h5>
+
+		                <p>
+		                    Compare different options and choose a property
+		                    that matches your requirements, lifestyle,
+		                    and budget.
+		                </p>
+
+		            </div>
+
+		            <div class="modal-footer">
+
+		                <button type="button"
+		                        class="btn btn-dark"
+		                        data-bs-dismiss="modal">
+
+		                    Close
+
+		                </button>
+
+		            </div>
+
+		        </div>
+
+		    </div>
+
+		</div>
+
+
+
+<!-- SELLING MODAL -->
+
+		<div class="modal fade" id="sellingModal" tabindex="-1">
+
+		    <div class="modal-dialog modal-lg modal-dialog-centered">
+
+		        <div class="modal-content">
+
+		            <div class="modal-header">
+
+		                <h4 class="modal-title">
+		                    Selling Your Property
+		                </h4>
+
+		                <button type="button"
+		                        class="btn-close"
+		                        data-bs-dismiss="modal">
+		                </button>
+
+		            </div>
+
+		            <div class="modal-body">
+
+		                <h5 class="guide-heading">
+		                    1. Understand Your Property's Value
+		                </h5>
+
+		                <p>
+		                    Research similar properties in your area to
+		                    understand the current market and determine
+		                    a suitable asking price.
+		                </p>
+
+		                <h5 class="guide-heading">
+		                    2. Prepare Your Property
+		                </h5>
+
+		                <p>
+		                    Clean and organize the property and complete
+		                    necessary repairs to create a good impression
+		                    for potential buyers.
+		                </p>
+
+		                <h5 class="guide-heading">
+		                    3. Present Your Property
+		                </h5>
+
+		                <p>
+		                    Use clear photographs and accurate information
+		                    to highlight the property's important features.
+		                </p>
+
+		                <h5 class="guide-heading">
+		                    4. Communicate With Buyers
+		                </h5>
+
+		                <p>
+		                    Answer questions clearly and arrange property
+		                    visits according to the buyer's requirements.
+		                </p>
+
+		                <h5 class="guide-heading">
+		                    5. Complete the Process
+		                </h5>
+
+		                <p>
+		                    Once you find a suitable buyer, make sure the
+		                    necessary documentation and transaction steps
+		                    are completed properly.
+		                </p>
+
+		            </div>
+
+		            <div class="modal-footer">
+
+		                <button type="button"
+		                        class="btn btn-dark"
+		                        data-bs-dismiss="modal">
+
+		                    Close
+
+		                </button>
+
+		            </div>
+
+		        </div>
+
+		    </div>
+
+		</div>
+
+
+
+<!-- LOCATION MODAL -->
+
+		<div class="modal fade" id="locationModal" tabindex="-1">
+
+		    <div class="modal-dialog modal-lg modal-dialog-centered">
+
+		        <div class="modal-content">
+
+		            <div class="modal-header">
+
+		                <h4 class="modal-title">
+		                    Choosing the Right Location
+		                </h4>
+
+		                <button type="button"
+		                        class="btn-close"
+		                        data-bs-dismiss="modal">
+		                </button>
+
+		            </div>
+
+		            <div class="modal-body">
+
+		                <h5 class="guide-heading">
+		                    Connectivity
+		                </h5>
+
+		                <p>
+		                    Check how easily the location connects to
+		                    major roads, public transportation, workplaces,
+		                    and other important areas.
+		                </p>
+
+		                <h5 class="guide-heading">
+		                    Nearby Facilities
+		                </h5>
+
+		                <p>
+		                    Look for nearby schools, hospitals, markets,
+		                    shopping centers, restaurants, and other
+		                    everyday facilities.
+		                </p>
+
+		                <h5 class="guide-heading">
+		                    Neighborhood
+		                </h5>
+
+		                <p>
+		                    Consider the surroundings, environment,
+		                    safety, cleanliness, and overall character
+		                    of the neighborhood.
+		                </p>
+
+		                <h5 class="guide-heading">
+		                    Future Development
+		                </h5>
+
+		                <p>
+		                    Consider planned infrastructure and development
+		                    projects that may influence the area's convenience
+		                    and property value in the future.
+		                </p>
+
+		            </div>
+
+		            <div class="modal-footer">
+
+		                <button type="button"
+		                        class="btn btn-dark"
+		                        data-bs-dismiss="modal">
+
+		                    Close
+
+		                </button>
+
+		            </div>
+
+		        </div>
+
+		    </div>
+
+		</div>
+
+
+
+<!-- PROPERTY TYPES MODAL  -->
+
+<!-- 		<div class="modal fade" id="propertyTypesModal" tabindex="-1">
+
+		    <div class="modal-dialog modal-lg modal-dialog-centered">
+
+		        <div class="modal-content">
+
+		            <div class="modal-header">
+
+		                <h4 class="modal-title">
+		                    Understanding Property Types
+		                </h4>
+
+		                <button type="button"
+		                        class="btn-close"
+		                        data-bs-dismiss="modal">
+		                </button>
+
+		            </div>
+
+		            <div class="modal-body">
+
+		                <h5 class="guide-heading">
+		                    Independent Houses
+		                </h5>
+
+		                <p>
+		                    Independent houses provide private living spaces
+		                    and may offer greater freedom for customization
+		                    and outdoor areas.
+		                </p>
+
+		                <h5 class="guide-heading">
+		                    Apartments
+		                </h5>
+
+		                <p>
+		                    Apartments are suitable for people who prefer
+		                    convenient facilities, shared amenities, and
+		                    organized residential communities.
+		                </p>
+
+		                <h5 class="guide-heading">
+		                    Villas
+		                </h5>
+
+		                <p>
+		                    Villas generally offer larger living spaces,
+		                    greater privacy, and additional outdoor areas.
+		                </p>
+
+		                <h5 class="guide-heading">
+		                    Commercial Properties
+		                </h5>
+
+		                <p>
+		                    Commercial properties include offices, shops,
+		                    and other spaces designed for business purposes.
+		                </p>
+
+		                <h5 class="guide-heading">
+		                    Choose According to Your Needs
+		                </h5>
+
+		                <p>
+		                    Consider your budget, lifestyle, location,
+		                    space requirements, and long-term plans before
+		                    selecting a property type.
+		                </p>
+
+		            </div>
+
+		            <div class="modal-footer">
+
+		                <button type="button"
+		                        class="btn btn-dark"
+		                        data-bs-dismiss="modal">
+
+		                    Close
+
+		                </button>
+
+		            </div>
+
+		        </div>
+
+		    </div>
+
+		</div>
+
+ -->
+
+<!-- CHECKLIST MODAL-->
+
+		<div class="modal fade" id="checklistModal" tabindex="-1">
+
+		    <div class="modal-dialog modal-lg modal-dialog-centered">
+
+		        <div class="modal-content">
+
+		            <div class="modal-header">
+
+		                <h4 class="modal-title">
+		                    Property Viewing Checklist
+		                </h4>
+
+		                <button type="button"
+		                        class="btn-close"
+		                        data-bs-dismiss="modal">
+		                </button>
+
+		            </div>
+
+		            <div class="modal-body">
+
+		                <h5 class="guide-heading">
+		                    ✓ Check the Property Condition
+		                </h5>
+
+		                <p>
+		                    Look for visible damage, cracks, moisture,
+		                    maintenance issues, and the general condition
+		                    of the property.
+		                </p>
+
+		                <h5 class="guide-heading">
+		                    ✓ Check Lighting and Ventilation
+		                </h5>
+
+		                <p>
+		                    Make sure rooms receive sufficient natural
+		                    light and have proper ventilation.
+		                </p>
+
+		                <h5 class="guide-heading">
+		                    ✓ Check Available Space
+		                </h5>
+
+		                <p>
+		                    Consider whether the room sizes, storage,
+		                    parking, and other spaces meet your requirements.
+		                </p>
+
+		                <h5 class="guide-heading">
+		                    ✓ Check the Surroundings
+		                </h5>
+
+		                <p>
+		                    Observe the neighborhood, noise levels,
+		                    accessibility, nearby facilities, and overall
+		                    environment.
+		                </p>
+
+		                <h5 class="guide-heading">
+		                    ✓ Ask Questions
+		                </h5>
+
+		                <p>
+		                    Ask the property owner or representative about
+		                    maintenance, utilities, ownership, and other
+		                    important details.
+		                </p>
+
+		            </div>
+
+		            <div class="modal-footer">
+
+		                <button type="button"
+		                        class="btn btn-dark"
+		                        data-bs-dismiss="modal">
+
+		                    Close
+
+		                </button>
+
+		            </div>
+
+		        </div>
+
+		    </div>
+
+		</div>
+
+
+
+<!-- DOCUMENTS MODAL-->
+
+
+		<div class="modal fade" id="documentsModal" tabindex="-1">
+
+		    <div class="modal-dialog modal-lg modal-dialog-centered">
+
+		        <div class="modal-content">
+
+		            <div class="modal-header">
+
+		                <h4 class="modal-title">
+		                    Understanding Property Documents
+		                </h4>
+
+		                <button type="button"
+		                        class="btn-close"
+		                        data-bs-dismiss="modal">
+		                </button>
+
+		            </div>
+
+		            <div class="modal-body">
+
+		                <h5 class="guide-heading">
+		                    Ownership Documents
+		                </h5>
+
+		                <p>
+		                    Review documents that establish the ownership
+		                    and legal status of the property.
+		                </p>
+
+		                <h5 class="guide-heading">
+		                    Property Records
+		                </h5>
+
+		                <p>
+		                    Check relevant property records and details
+		                    associated with the property.
+		                </p>
+
+		                <h5 class="guide-heading">
+		                    Sale and Purchase Documents
+		                </h5>
+
+		                <p>
+		                    Carefully review agreements and transaction
+		                    documents before signing or making payments.
+		                </p>
+
+		                <h5 class="guide-heading">
+		                    Property Approvals
+		                </h5>
+
+		                <p>
+		                    Where applicable, verify relevant permissions,
+		                    approvals, and other required documentation.
+		                </p>
+
+		                <h5 class="guide-heading">
+		                    Take Professional Advice
+		                </h5>
+
+		                <p>
+		                    For important property transactions, consider
+		                    consulting a qualified legal or property
+		                    professional before making a final decision.
+		                </p>
+
+		            </div>
+
+		            <div class="modal-footer">
+
+		                <button type="button"
+		                        class="btn btn-dark"
+		                        data-bs-dismiss="modal">
+
+		                    Close
+
+		                </button>
+
+		            </div>
+
+		        </div>
+
+		    </div>
+
+		</div>
+
+
+
+<!--  CTA  -->
+
+		<div class="container rounded-4 text-white py-5 mt-5" style="background-color:#F8F1E8;">
+
+		    <div class="container text-center text-secondary">
+
+		        <h2 class="fw-bold">
+		            Need Help Finding the Right <span style="color:goldenrod;">Property?</span>
+		        </h2>
+
+		        <p class="mb-4">
+		            Our team is here to help you explore properties,
+		            understand your options, and take the next step with confidence.
+		        </p>
+
+		        <a href="contact.html"
+		           class="btn btn-outline-dark px-4 py-2">
+
+		            Get In Touch
+
+		        </a>
+
+		    </div>
+
+		</div>
+
+
+
+<!-- Footer  -->
+		<div class="bg-dark footer mt-5">
+		    <div class="px-5">
+		        <div class="row g-4">
+
+		            <div class="col-12 col-md-12 col-lg-3 text-center">
+		                <span class="text-white" style="font-size: 32px;">
+		                    <i class="fa fa-house-tsunami text-warning"></i> ESTORA
+		                </span>
+
+		                <small class="d-block text-white" style="font-size: 12px;">
+		                    Real Estate & Property Showcase
+		                </small>
+		                
+		                <p class="text-white">
+		                	We help you find more than 
+		                	<br>just a house- we help you find  
+		                	<br>a place to call home.
+		                </p>
+		                <a href="https://www.facebook.com/" target="_blank"><i class="fa-brands fa-square-facebook text-white fs-3" target="_blank"></i></a>
+		                <a href="https://www.linkedin.com/in/khushiwankhede/" target="_blank"><i class="fa-brands fa-linkedin text-white fs-3 ms-3"></i></a>
+		                <a href="https://x.com/?lang=en-in" target="_blank"><i class="fa-brands fa-square-x-twitter text-white fs-3 ms-3" target="_blank"></i></a>
+		                <a href="https://www.instagram.com/" target="_blank"><i class="fa-brands fa-instagram text-white fs-3 ms-3"></i></a>
+		            </div>
+
+		            <div class="col-6 col-md-6 col-lg-2 text-white border-start border-secondary">
+		                <p class="fw-bold">Quick Links</p>
+		                <a href="StaticWebsite.html" class="text-decoration-none text-secondary d-block mb-2">Home</a>
+		                <a href="https://forms.gle/nivsktY9n61EztyS8" target="_blank" class="text-decoration-none text-secondary d-block mb-2">Buy</a>
+		                <a href="https://forms.gle/nivsktY9n61EztyS8" target="_blank" class="text-decoration-none text-secondary d-block mb-2">Sell</a>
+		                <a href="about.html" class="text-decoration-none text-secondary d-block mb-2">About Us</a>
+		                <a href="contact.html" target="_blank" class="text-decoration-none text-secondary d-block">Contact</a>
+		            </div>
+
+		            <div class="col-6 col-md-6 col-lg-2 text-white">
+		                <p class="fw-bold">Resources</p>
+		                
+		                <a href="guides.html" class="text-decoration-none text-secondary d-block mb-2">Guides</a>
+		                <a href="faqs.html" class="text-decoration-none text-secondary d-block mb-2">FAQs</a>
+		                <a href="termscondition.html" class="text-decoration-none text-secondary d-block mb-2">Privacy Policy</a>
+		                <a href="termscondition.html" class="text-decoration-none text-secondary d-block">Terms and Conditions</a>
+		            </div>
+
+		            <div class="col-6 col-md-6 col-lg-2 border-end border-secondary text-white">
+		                <p class="fw-bold">Property Type</p>
+		                <a href="appartmentproperty.html" class="text-decoration-none text-secondary d-block mb-2">Apartments</a>
+		                <a href="villaproperty.html" class="text-decoration-none text-secondary d-block mb-2">Villas</a>
+		                <a href="houseproperty.html" class="text-decoration-none text-secondary d-block mb-2">Houses</a>
+		                <a href="commercialproperty.html" class="text-decoration-none text-secondary d-block mb-2">Commercials</a>
+		                <a href="landproperty.html" class="text-decoration-none text-secondary d-block">Land</a>
+		            </div>
+
+		            <div class="col-6 col-md-6 col-lg-3 text-white px-5">
+		                <p class="fw-bold">Contact Us</p>
+
+		                <a href="tel:+919876543210"
+		                   class="text-decoration-none text-secondary d-block mb-2">
+		                    <i class="fa-solid fa-phone me-2"></i>
+		                    +91 98765 43210
+		                </a>
+
+		                <a href="mailto:info@estora.com"
+		                   class="text-decoration-none text-secondary d-block mb-2">
+		                    <i class="fa-solid fa-inbox me-2"></i>
+		                    info@estora.com
+		                </a>
+
+		                <a href="#"
+		                   class="text-decoration-none text-secondary d-block">
+		                    <i class="fa-solid fa-earth-americas me-2"></i>
+		                    Nagpur, Maharashtra, India
+		                </a>
+		            </div>
+
+		        </div>
+		    </div>
+		</div>
+
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
