@@ -11,6 +11,8 @@ ESTORA is a real estate website built using HTML, CSS, and Bootstrap 5. It provi
 - HTML5
 - CSS3
 - Bootstrap 5
+- Java Script
+- JQuery
 
 ## Features
 
